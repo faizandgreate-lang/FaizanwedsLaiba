@@ -43,6 +43,176 @@
 
   <style>
     /* ========================================================= */
+    /* 1. 5 ROYAL LUXURY PALETTES (RANDOMIZED ON REFRESH)        */
+    /* ========================================================= */
+    :root,
+    [data-palette="royal_plum_copper"] {
+      --bg-base: #1D0B16;
+      --bg-mid: #381429;
+      --bg-lift: #54203E;
+      --accent-deep: #8C4A19;
+      --accent-primary: #D98A4E;
+      --accent-bright: #FAD7B5;
+      --parchment-light: #FFF8F2;
+      --parchment-warm: #F5E6D8;
+      --ink-dark: #2B1320;
+      --aura-rgba: rgba(84, 32, 62, 0.65);
+      --sparkle-rgb: 250, 215, 181;
+    }
+
+    [data-palette="midnight_teal_brass"] {
+      --bg-base: #06181A;
+      --bg-mid: #0D3338;
+      --bg-lift: #175259;
+      --accent-deep: #8A6414;
+      --accent-primary: #D4A338;
+      --accent-bright: #F7E09E;
+      --parchment-light: #FBF9F2;
+      --parchment-warm: #EFE7D3;
+      --ink-dark: #0A2529;
+      --aura-rgba: rgba(23, 82, 89, 0.65);
+      --sparkle-rgb: 247, 224, 158;
+    }
+
+    [data-palette="obsidian_champagne_rose"] {
+      --bg-base: #1A0A10;
+      --bg-mid: #361421;
+      --bg-lift: #522034;
+      --accent-deep: #91525D;
+      --accent-primary: #D995A0;
+      --accent-bright: #FADCE1;
+      --parchment-light: #FFF8F9;
+      --parchment-warm: #F5E4E7;
+      --ink-dark: #291019;
+      --aura-rgba: rgba(82, 32, 52, 0.65);
+      --sparkle-rgb: 250, 220, 225;
+    }
+
+    [data-palette="imperial_forest_ivory"] {
+      --bg-base: #071911;
+      --bg-mid: #103323;
+      --bg-lift: #1B5239;
+      --accent-deep: #876617;
+      --accent-primary: #CFA23A;
+      --accent-bright: #F5DF9D;
+      --parchment-light: #FCF9F2;
+      --parchment-warm: #F0E8D5;
+      --ink-dark: #0B261A;
+      --aura-rgba: rgba(27, 82, 57, 0.65);
+      --sparkle-rgb: 245, 223, 157;
+    }
+
+    [data-palette="royal_indigo_amber"] {
+      --bg-base: #090D24;
+      --bg-mid: #141D4A;
+      --bg-lift: #223073;
+      --accent-deep: #965D14;
+      --accent-primary: #E09B38;
+      --accent-bright: #FCE0AD;
+      --parchment-light: #FDF9F3;
+      --parchment-warm: #F2E8D8;
+      --ink-dark: #0E1436;
+      --aura-rgba: rgba(34, 48, 115, 0.65);
+      --sparkle-rgb: 252, 224, 173;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 18%, var(--aura-rgba) 0%, var(--bg-mid) 50%, var(--bg-base) 100%);
+      color: #FFF8F2;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ========================================================= */
+    /* 2. MULTILINGUAL TYPOGRAPHY & ENTRANCE ANIMATIONS          */
+    /* ========================================================= */
+    html[lang="hi"] .lang-display {
+      font-family: "Rozha One", "Noto Serif Devanagari", serif;
+      letter-spacing: 0.01em;
+    }
+    html[lang="hi"] .lang-serif {
+      font-family: "Noto Serif Devanagari", "Cormorant Garamond", serif;
+    }
+    html[lang="ur"] .lang-display {
+      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
+      line-height: 1.9;
+      letter-spacing: 0;
+    }
+    html[lang="ur"] .lang-serif {
+      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
+      line-height: 2.05;
+    }
+    html[dir="rtl"] .lang-badge {
+      letter-spacing: 0.03em !important;
+      line-height: 1.75;
+    }
+
+    @keyframes textRevealRise {
+      0% { opacity: 0; transform: translateY(14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .text-animate-in {
+      animation: textRevealRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* ========================================================= */
+    /* 3. EDITORIAL PARCHMENT & ARCHITECTURAL GLASS PANELS       */
+    /* ========================================================= */
+    .editorial-parchment-panel {
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.82) 0%, transparent 65%),
+        linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-warm) 100%);
+      border: 1.5px solid var(--accent-primary);
+      box-shadow:
+        0 28px 65px rgba(0, 0, 0, 0.58),
+        0 8px 20px rgba(0, 0, 0, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.92),
+        inset 0 0 34px rgba(224, 159, 103, 0.16);
+      color: var(--ink-dark);
+      transition: transform 0.25s ease-out;
+    }
+
+    .editorial-parchment-panel::before {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(224, 159, 103, 0.45);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    .editorial-ink-text {
+      background: linear-gradient(135deg, var(--ink-dark) 0%, var(--accent-deep) 52%, var(--ink-dark) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .editorial-btn {
+      background: linear-gradient(135deg, var(--bg-mid) 0%, var(--bg-lift) 50%, var(--bg-mid) 100%);
+      color: var(--accent-bright);
+      border: 1.5px solid var(--accent-primary);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .editorial-btn:hover {
+      filter: brightness(1.14);
+      transform: translateY(-2px);
+    }
+
+    .architectural-glass-panel {
+      background: linear-gradient(165deg, rgba(255, 255, 255, 0.08) 0%, rgba(0, 0, 0, 0.42) 100%);
+      border: 1.5px solid rgba(250, 215, 181, 0.42);
+      box-shadow:
+        0 28px 65px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(16px);
+      color: #FFF8F2;
+    }
+
+    /* ========================================================= */
     /* 4. PORTAL OVERLAY & 5 REALISTIC LUXURY MOBILE ENTRY RIGS  */
     /* ========================================================= */
     #portalOverlay {

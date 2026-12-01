@@ -43,287 +43,13 @@
 
   <style>
     /* ========================================================= */
-    /* 1. ROYAL COLOR PALETTES (5 DISTINCT PALETTES)             */
-    /* ========================================================= */
-    :root,
-    [data-palette="royal_plum_copper"] {
-      --bg-base: #1D0B16;
-      --bg-mid: #341328;
-      --bg-lift: #4E1D3B;
-      --accent-primary: #E09F67;
-      --accent-bright: #FAD7B5;
-      --accent-deep: #9E6230;
-      --parchment-light: #FFF8F2;
-      --parchment-warm: #F4E4D8;
-      --ink-dark: #2B1320;
-      --ink-mid: #572642;
-      --sparkle-rgb: 250, 215, 181;
-      --aura-rgba: rgba(126, 46, 94, 0.48);
-    }
-
-    [data-palette="midnight_teal_brass"] {
-      --bg-base: #07191E;
-      --bg-mid: #0E2E37;
-      --bg-lift: #174957;
-      --accent-primary: #D9B05C;
-      --accent-bright: #F7E3AE;
-      --accent-deep: #96732B;
-      --parchment-light: #FAF8F2;
-      --parchment-warm: #EDE4D0;
-      --ink-dark: #0A2229;
-      --ink-mid: #164452;
-      --sparkle-rgb: 247, 227, 174;
-      --aura-rgba: rgba(23, 73, 87, 0.52);
-    }
-
-    [data-palette="obsidian_champagne_rose"] {
-      --bg-base: #160B10;
-      --bg-mid: #2A121C;
-      --bg-lift: #421B2B;
-      --accent-primary: #E3A598;
-      --accent-bright: #FCE2DC;
-      --accent-deep: #9E6357;
-      --parchment-light: #FFF7F5;
-      --parchment-warm: #F5E2DD;
-      --ink-dark: #260E18;
-      --ink-mid: #541F35;
-      --sparkle-rgb: 252, 226, 220;
-      --aura-rgba: rgba(110, 42, 69, 0.5);
-    }
-
-    [data-palette="imperial_forest_ivory"] {
-      --bg-base: #081A10;
-      --bg-mid: #123320;
-      --bg-lift: #1E5235;
-      --accent-primary: #E5C158;
-      --accent-bright: #FFF0B8;
-      --accent-deep: #9E7C1E;
-      --parchment-light: #FCFBF5;
-      --parchment-warm: #EFE9D6;
-      --ink-dark: #0B2416;
-      --ink-mid: #194A2E;
-      --sparkle-rgb: 255, 240, 184;
-      --aura-rgba: rgba(30, 82, 53, 0.52);
-    }
-
-    [data-palette="royal_indigo_amber"] {
-      --bg-base: #0B0E24;
-      --bg-mid: #161C45;
-      --bg-lift: #242E6E;
-      --accent-primary: #F0A84B;
-      --accent-bright: #FFE1B0;
-      --accent-deep: #A66619;
-      --parchment-light: #FFF9F0;
-      --parchment-warm: #F5E8D3;
-      --ink-dark: #101536;
-      --ink-mid: #212B66;
-      --sparkle-rgb: 255, 225, 176;
-      --aura-rgba: rgba(36, 46, 110, 0.54);
-    }
-
-    body {
-      background-color: var(--bg-base);
-      color: var(--ink-dark);
-      overflow-x: hidden;
-      transition: background-color 0.75s ease;
-    }
-
-    /* Typography adaptations for Hindi & Urdu (prevent clipping/overlap) */
-    html[lang="hi"] .lang-display {
-      font-family: "Rozha One", "Noto Serif Devanagari", serif;
-      letter-spacing: 0.01em;
-      line-height: 1.35;
-    }
-    html[lang="hi"] .lang-serif {
-      font-family: "Noto Serif Devanagari", "Cormorant Garamond", serif;
-      line-height: 1.75;
-    }
-    html[lang="hi"] .lang-badge {
-      line-height: 1.5;
-    }
-    html[lang="ur"] .lang-display {
-      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
-      line-height: 2.15 !important;
-      letter-spacing: 0;
-      padding-top: 0.15em;
-      padding-bottom: 0.15em;
-    }
-    html[lang="ur"] .lang-serif {
-      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
-      line-height: 2.25 !important;
-    }
-    html[dir="rtl"] .lang-badge {
-      letter-spacing: 0 !important;
-      line-height: 1.95 !important;
-    }
-
-    .lang-badge {
-      white-space: normal;
-      word-break: break-word;
-    }
-
-    [data-palette="midnight_teal_brass"] {
-      --bg-base: #07191E;
-      --bg-mid: #0E2E37;
-      --bg-lift: #174957;
-      --accent-primary: #D9B05C;
-      --accent-bright: #F7E3AE;
-      --accent-deep: #96732B;
-      --parchment-light: #FAF8F2;
-      --parchment-warm: #EDE4D0;
-      --ink-dark: #0A2229;
-      --ink-mid: #164452;
-      --sparkle-rgb: 247, 227, 174;
-      --aura-rgba: rgba(23, 73, 87, 0.52);
-    }
-
-    [data-palette="obsidian_champagne_rose"] {
-      --bg-base: #160B10;
-      --bg-mid: #2A121C;
-      --bg-lift: #421B2B;
-      --accent-primary: #E3A598;
-      --accent-bright: #FCE2DC;
-      --accent-deep: #9E6357;
-      --parchment-light: #FFF7F5;
-      --parchment-warm: #F5E2DD;
-      --ink-dark: #260E18;
-      --ink-mid: #541F35;
-      --sparkle-rgb: 252, 226, 220;
-      --aura-rgba: rgba(110, 42, 69, 0.5);
-    }
-
-    body {
-      background-color: var(--bg-base);
-      color: var(--ink-dark);
-      overflow-x: hidden;
-      transition: background-color 0.75s ease;
-    }
-
-    /* Typography adaptations for Hindi & Urdu */
-    html[lang="hi"] .lang-display {
-      font-family: "Rozha One", "Noto Serif Devanagari", serif;
-      letter-spacing: 0.01em;
-    }
-    html[lang="hi"] .lang-serif {
-      font-family: "Noto Serif Devanagari", "Cormorant Garamond", serif;
-    }
-    html[lang="ur"] .lang-display {
-      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
-      line-height: 1.9;
-      letter-spacing: 0;
-    }
-    html[lang="ur"] .lang-serif {
-      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
-      line-height: 2.05;
-    }
-    html[dir="rtl"] .lang-badge {
-      letter-spacing: 0.03em !important;
-      line-height: 1.75;
-    }
-
-    /* Inside Text Entrance Animations */
-    @keyframes textRiseFade {
-      0% {
-        opacity: 0;
-        transform: translate3d(0, 18px, 0) scale(0.98);
-      }
-      100% {
-        opacity: 1;
-        transform: translate3d(0, 0, 0) scale(1);
-      }
-    }
-
-    .text-animate-in {
-      animation: textRiseFade 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-
-    /* Foil & Metallic Accents */
-    .metallic-accent-text {
-      background: linear-gradient(
-        120deg,
-        var(--accent-deep) 0%,
-        var(--accent-bright) 30%,
-        var(--accent-primary) 52%,
-        var(--accent-bright) 76%,
-        var(--accent-deep) 100%
-      );
-      background-size: 200% auto;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: metallicSweep 6.5s linear infinite;
-    }
-
-    .editorial-ink-text {
-      background: linear-gradient(135deg, var(--ink-dark) 0%, var(--ink-mid) 55%, var(--ink-dark) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    @keyframes metallicSweep {
-      to { background-position: 200% center; }
-    }
-
-    /* Parchment Editorial Panel */
-    .editorial-parchment-panel {
-      position: relative;
-      background:
-        radial-gradient(circle at 50% 0%, rgba(250, 215, 181, 0.22) 0%, transparent 65%),
-        linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-warm) 100%);
-      border: 1.5px solid var(--accent-primary);
-      box-shadow:
-        0 26px 60px rgba(4, 2, 6, 0.62),
-        inset 0 1px 0 rgba(255, 255, 255, 0.9),
-        inset 0 0 32px rgba(224, 159, 103, 0.14);
-      color: var(--ink-dark);
-      transition: background 0.6s ease, border-color 0.6s ease, transform 0.25s ease-out;
-      transform-style: preserve-3d;
-    }
-
-    .editorial-parchment-panel::before {
-      content: '';
-      position: absolute;
-      inset: 7px;
-      border: 1px solid rgba(224, 159, 103, 0.45);
-      border-radius: inherit;
-      pointer-events: none;
-    }
-
-    /* Dark Architectural Glass Column */
-    .architectural-glass-panel {
-      background: linear-gradient(165deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
-      border: 1.5px solid rgba(224, 159, 103, 0.48);
-      box-shadow:
-        0 24px 55px rgba(0, 0, 0, 0.55),
-        inset 0 1px 0 rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(14px);
-      color: var(--parchment-light);
-      transition: border-color 0.6s ease;
-    }
-
-    .editorial-btn {
-      background: linear-gradient(135deg, var(--bg-mid) 0%, var(--bg-lift) 50%, var(--bg-mid) 100%);
-      color: var(--accent-bright);
-      border: 1.5px solid var(--accent-primary);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
-      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .editorial-btn:hover {
-      filter: brightness(1.14);
-      transform: translateY(-2px);
-    }
-
-    .editorial-btn:active {
-      transform: scale(0.97);
-    }
-
-    /* ========================================================= */
-    /* 2. MULTI-STYLE 3D PORTAL OVERLAY (5 RANDOMIZED OPENINGS)   */
+    /* 4. PORTAL OVERLAY & 5 REALISTIC LUXURY MOBILE ENTRY RIGS  */
     /* ========================================================= */
     #portalOverlay {
       perspective: 2200px;
-      background: radial-gradient(circle at 50% 45%, var(--bg-lift) 0%, var(--bg-mid) 48%, var(--bg-base) 100%);
-      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s ease;
+      background:
+        radial-gradient(circle at 50% 44%, var(--aura-rgba) 0%, var(--bg-mid) 46%, var(--bg-base) 100%);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.9s ease;
     }
 
     #portalOverlay.portal-hidden {
@@ -332,20 +58,28 @@
       pointer-events: none;
     }
 
-    /* Style 1: 3D Cube Prism */
-    .cube-stage {
-      perspective: 1400px;
-      width: 224px;
-      height: 224px;
-      position: relative;
-      margin: 0 auto;
+    /* Ambient Golden Halo Behind Any Active Entry Object */
+    .portal-ambient-halo {
+      position: absolute;
+      width: min(340px, 84vw);
+      height: min(340px, 84vw);
+      border-radius: 9999px;
+      background: radial-gradient(circle, var(--accent-primary) 0%, transparent 68%);
+      opacity: 0.24;
+      filter: blur(28px);
+      pointer-events: none;
+      z-index: 1;
     }
 
+    /* RIG 1: Sculpted 3D Jewel-Box Cube Prism */
+    .cube-stage {
+      width: 205px;
+      height: 205px;
+      perspective: 1150px;
+      margin: 0 auto;
+    }
     @media (min-width: 640px) {
-      .cube-stage {
-        width: 256px;
-        height: 256px;
-      }
+      .cube-stage { width: 245px; height: 245px; }
     }
 
     .cube-3d {
@@ -353,295 +87,303 @@
       height: 100%;
       position: relative;
       transform-style: preserve-3d;
-      animation: cubeAmbientSpin 14s infinite linear;
-      will-change: transform;
+      animation: cubeAutoRotate 15s linear infinite;
     }
-
     .cube-3d.paused-spin {
-      animation: none;
+      animation-play-state: paused;
     }
 
-    @keyframes cubeAmbientSpin {
-      0% { transform: rotateX(-22deg) rotateY(0deg); }
-      50% { transform: rotateX(18deg) rotateY(180deg); }
-      100% { transform: rotateX(-22deg) rotateY(360deg); }
+    @keyframes cubeAutoRotate {
+      0%   { transform: rotateX(-16deg) rotateY(0deg); }
+      100% { transform: rotateX(-16deg) rotateY(360deg); }
     }
 
     .cube-face {
       position: absolute;
       inset: 0;
-      border: 1.5px solid var(--accent-primary);
-      background: linear-gradient(155deg, var(--bg-lift) 0%, var(--bg-mid) 55%, var(--bg-base) 100%);
+      border: 2px solid var(--accent-bright);
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.22) 0%, transparent 55%),
+        radial-gradient(circle at 75% 80%, rgba(0, 0, 0, 0.55) 0%, transparent 60%),
+        linear-gradient(145deg, var(--bg-lift) 0%, var(--bg-mid) 52%, var(--bg-base) 100%);
       box-shadow:
-        inset 0 0 28px rgba(0, 0, 0, 0.55),
-        0 0 24px rgba(224, 159, 103, 0.16);
+        inset 0 0 0 5px rgba(0, 0, 0, 0.35),
+        inset 0 0 0 6.5px var(--accent-primary),
+        inset 0 0 34px rgba(0, 0, 0, 0.72),
+        0 18px 40px rgba(0, 0, 0, 0.55);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       padding: 1.1rem;
       text-align: center;
-      overflow: hidden;
       backface-visibility: visible;
     }
 
-    .cube-face-front  { transform: translateZ(112px); }
-    .cube-face-back   { transform: rotateY(180deg) translateZ(112px); }
-    .cube-face-right  { transform: rotateY(90deg) translateZ(112px); }
-    .cube-face-left   { transform: rotateY(-90deg) translateZ(112px); }
-    .cube-face-top    { transform: rotateX(90deg) translateZ(112px); }
-    .cube-face-bottom { transform: rotateX(-90deg) translateZ(112px); }
+    .cube-face-front  { transform: translateZ(102.5px); }
+    .cube-face-back   { transform: rotateY(180deg) translateZ(102.5px); }
+    .cube-face-right  { transform: rotateY(90deg) translateZ(102.5px); }
+    .cube-face-left   { transform: rotateY(-90deg) translateZ(102.5px); }
+    .cube-face-top    { transform: rotateX(90deg) translateZ(102.5px); }
+    .cube-face-bottom { transform: rotateX(-90deg) translateZ(102.5px); }
 
     @media (min-width: 640px) {
-      .cube-face-front  { transform: translateZ(128px); }
-      .cube-face-back   { transform: rotateY(180deg) translateZ(128px); }
-      .cube-face-right  { transform: rotateY(90deg) translateZ(128px); }
-      .cube-face-left   { transform: rotateY(-90deg) translateZ(128px); }
-      .cube-face-top    { transform: rotateX(90deg) translateZ(128px); }
-      .cube-face-bottom { transform: rotateX(-90deg) translateZ(128px); }
+      .cube-face-front  { transform: translateZ(122.5px); }
+      .cube-face-back   { transform: rotateY(180deg) translateZ(122.5px); }
+      .cube-face-right  { transform: rotateY(90deg) translateZ(122.5px); }
+      .cube-face-left   { transform: rotateY(-90deg) translateZ(122.5px); }
+      .cube-face-top    { transform: rotateX(90deg) translateZ(122.5px); }
+      .cube-face-bottom { transform: rotateX(-90deg) translateZ(122.5px); }
     }
 
-    /* Style 2: Royal Envelope Rig */
+    /* RIG 2: Tactile Velvet Envelope with Gold Foil Liner & Embossed Wax Seal */
     .alt-envelope-rig {
-      width: 300px;
-      height: 215px;
+      width: min(336px, 88vw);
+      height: 222px;
       margin: 0 auto;
       position: relative;
       transform-style: preserve-3d;
       perspective: 1400px;
+      animation: gentleRigHover 5.5s ease-in-out infinite;
     }
     @media (min-width: 640px) {
-      .alt-envelope-rig { width: 360px; height: 245px; }
+      .alt-envelope-rig { width: 410px; height: 268px; }
+    }
+    @keyframes gentleRigHover {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
     }
     .alt-env-body {
       position: absolute;
       inset: 0;
-      border-radius: 16px;
-      border: 1.5px solid var(--accent-primary);
-      background: linear-gradient(160deg, var(--bg-lift) 0%, var(--bg-base) 100%);
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
-      overflow: hidden;
-    }
-    .alt-env-card {
-      position: absolute;
-      inset: 14px 16px;
-      border-radius: 10px;
-      background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-warm) 100%);
-      border: 1px solid var(--accent-primary);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      z-index: 6;
-      color: var(--ink-dark);
-      overflow: hidden;
-    }
-    .alt-env-flap {
-      position: absolute;
-      inset: 0;
-      transform-origin: top center;
-      transform-style: preserve-3d;
-      clip-path: polygon(0 0, 100% 0, 50% 56%);
-      background: linear-gradient(180deg, var(--bg-lift) 0%, var(--bg-mid) 100%);
-      border-bottom: 1px solid var(--accent-primary);
-      z-index: 12;
-      backface-visibility: hidden;
-    }
-
-    /* Style 3: Twin Doors Rig */
-    .alt-doors-rig {
-      width: 284px;
-      height: 265px;
-      margin: 0 auto;
-      position: relative;
-      transform-style: preserve-3d;
-      perspective: 1400px;
-      border-radius: 142px 142px 18px 18px;
-      border: 2px solid var(--accent-primary);
-      overflow: hidden;
-      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.75);
-    }
-    @media (min-width: 640px) {
-      .alt-doors-rig { width: 330px; height: 295px; }
-    }
-    .alt-door-panel {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      width: 50%;
-      background: linear-gradient(165deg, var(--bg-lift) 0%, var(--bg-base) 100%);
-      border-color: var(--accent-primary);
-      z-index: 10;
-    }
-    .alt-door-l { left: 0; transform-origin: left center; border-right: 1px solid var(--accent-primary); }
-    .alt-door-r { right: 0; transform-origin: right center; border-left: 1px solid var(--accent-primary); }
-
-    /* Style 4: Diamond Prism Star Rig */
-    .alt-prism-rig {
-      width: 236px;
-      height: 236px;
-      margin: 0 auto;
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .alt-prism-diamond {
-      width: 158px;
-      height: 158px;
-      transform: rotate(45deg);
-      border: 2px solid var(--accent-primary);
-      background: radial-gradient(circle, var(--bg-lift) 0%, var(--bg-base) 100%);
-      box-shadow: 0 0 40px rgba(224, 159, 103, 0.25);
-    }
-
-    /* Style 5: Royal Scroll Rig */
-    .alt-scroll-rig {
-      width: 300px;
-      height: 225px;
-      margin: 0 auto;
-      position: relative;
       border-radius: 18px;
-      border: 1.5px solid var(--accent-primary);
-      background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-warm) 100%);
-      color: var(--ink-dark);
-      box-shadow: 0 26px 60px rgba(0, 0, 0, 0.72);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 1.35rem;
-      overflow: hidden;
+      border: 1.5px solid var(--accent-bright);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.16) 0%, transparent 60%),
+        linear-gradient(160deg, var(--bg-lift) 0%, var(--bg-mid) 50%, var(--bg-base) 100%);
+      box-shadow:
+        0 30px 70px rgba(0, 0, 0, 0.8),
+        0 10px 24px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
     }
-    @media (min-width: 640px) {
-      .alt-scroll-rig { width: 350px; height: 240px; }
-    }
-
-    .cube-face-front  { transform: translateZ(105px); }
-    .cube-face-back   { transform: rotateY(180deg) translateZ(105px); }
-    .cube-face-right  { transform: rotateY(90deg) translateZ(105px); }
-    .cube-face-left   { transform: rotateY(-90deg) translateZ(105px); }
-    .cube-face-top    { transform: rotateX(90deg) translateZ(105px); }
-    .cube-face-bottom { transform: rotateX(-90deg) translateZ(105px); }
-
-    @media (min-width: 640px) {
-      .cube-face-front  { transform: translateZ(120px); }
-      .cube-face-back   { transform: rotateY(180deg) translateZ(120px); }
-      .cube-face-right  { transform: rotateY(90deg) translateZ(120px); }
-      .cube-face-left   { transform: rotateY(-90deg) translateZ(120px); }
-      .cube-face-top    { transform: rotateX(90deg) translateZ(120px); }
-      .cube-face-bottom { transform: rotateX(-90deg) translateZ(120px); }
-    }
-
-    /* Style 2: Royal Envelope Rig */
-    .alt-envelope-rig {
-      width: 290px;
-      height: 195px;
-      margin: 0 auto;
-      position: relative;
-      transform-style: preserve-3d;
-      perspective: 1400px;
-    }
-    @media (min-width: 640px) {
-      .alt-envelope-rig { width: 340px; height: 225px; }
-    }
-    .alt-env-body {
+    .alt-env-cavity {
       position: absolute;
-      inset: 0;
-      border-radius: 16px;
-      border: 1.5px solid var(--accent-primary);
-      background: linear-gradient(160deg, var(--bg-lift) 0%, var(--bg-base) 100%);
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
-      overflow: hidden;
+      inset: 6px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.72) 0%, var(--bg-base) 100%);
+      box-shadow: inset 0 12px 26px rgba(0, 0, 0, 0.85);
+      z-index: 3;
     }
     .alt-env-card {
       position: absolute;
       inset: 14px 18px;
-      border-radius: 10px;
-      background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-warm) 100%);
-      border: 1px solid var(--accent-primary);
+      border-radius: 14px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.85) 0%, transparent 65%),
+        linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-warm) 100%);
+      border: 1.5px solid var(--accent-primary);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
+      padding: 0.85rem;
       z-index: 6;
       color: var(--ink-dark);
+      box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.5),
+        inset 0 0 0 4px var(--parchment-light),
+        inset 0 0 0 5px rgba(224, 159, 103, 0.45);
+      opacity: 0;
+    }
+    .alt-env-pocket {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      z-index: 9;
+      pointer-events: none;
     }
     .alt-env-flap {
       position: absolute;
       inset: 0;
       transform-origin: top center;
       transform-style: preserve-3d;
-      clip-path: polygon(0 0, 100% 0, 50% 56%);
-      background: linear-gradient(180deg, var(--bg-lift) 0%, var(--bg-mid) 100%);
-      border-bottom: 1px solid var(--accent-primary);
       z-index: 12;
+      filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.65));
+    }
+    .alt-env-flap-front,
+    .alt-env-flap-back {
+      position: absolute;
+      inset: 0;
+      clip-path: polygon(0 0, 100% 0, 50% 57%);
+      -webkit-backface-visibility: hidden;
       backface-visibility: hidden;
+      border-top-left-radius: 18px;
+      border-top-right-radius: 18px;
+    }
+    .alt-env-flap-front {
+      background:
+        radial-gradient(circle at 50% 10%, rgba(255, 255, 255, 0.2) 0%, transparent 65%),
+        linear-gradient(180deg, var(--bg-lift) 0%, var(--bg-mid) 70%, var(--bg-base) 100%);
+    }
+    .alt-env-flap-back {
+      transform: rotateX(180deg);
+      background: linear-gradient(180deg, var(--accent-deep) 0%, var(--accent-primary) 52%, var(--accent-bright) 100%);
+    }
+    .luxury-wax-seal {
+      background: radial-gradient(circle at 30% 25%, #FFF8DC 0%, var(--accent-bright) 34%, var(--accent-primary) 72%, var(--accent-deep) 100%);
+      box-shadow:
+        0 12px 26px rgba(0, 0, 0, 0.78),
+        inset 0 2px 5px rgba(255, 255, 255, 0.9),
+        inset 0 -3px 7px rgba(0, 0, 0, 0.65),
+        0 0 0 3px rgba(250, 215, 181, 0.42);
     }
 
-    /* Style 3: Twin Doors Rig */
+    /* RIG 3: Carved Mughal Palace Archway & Ornate Wood-and-Gold Doors */
     .alt-doors-rig {
-      width: 270px;
-      height: 250px;
+      width: min(304px, 82vw);
+      height: 315px;
       margin: 0 auto;
       position: relative;
       transform-style: preserve-3d;
-      perspective: 1400px;
-      border-radius: 140px 140px 18px 18px;
-      border: 2px solid var(--accent-primary);
+      perspective: 1500px;
+      border-radius: 160px 160px 20px 20px;
+      border: 2.5px solid var(--accent-bright);
       overflow: hidden;
-      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.75);
+      background: var(--bg-base);
+      box-shadow:
+        0 32px 75px rgba(0, 0, 0, 0.85),
+        0 0 0 5px rgba(0, 0, 0, 0.45),
+        0 0 0 6.5px var(--accent-primary),
+        inset 0 0 30px rgba(0, 0, 0, 0.8);
     }
     @media (min-width: 640px) {
-      .alt-doors-rig { width: 310px; height: 280px; }
+      .alt-doors-rig { width: 355px; height: 365px; border-radius: 185px 185px 22px 22px; }
     }
     .alt-door-panel {
       position: absolute;
       top: 0;
       bottom: 0;
       width: 50%;
-      background: linear-gradient(165deg, var(--bg-lift) 0%, var(--bg-base) 100%);
-      border-color: var(--accent-primary);
+      background:
+        radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.14) 0%, transparent 65%),
+        linear-gradient(165deg, var(--bg-lift) 0%, var(--bg-mid) 52%, var(--bg-base) 100%);
+      box-shadow: inset 0 0 26px rgba(0, 0, 0, 0.7);
       z-index: 10;
     }
-    .alt-door-l { left: 0; transform-origin: left center; border-right: 1px solid var(--accent-primary); }
-    .alt-door-r { right: 0; transform-origin: right center; border-left: 1px solid var(--accent-primary); }
+    .alt-door-l { left: 0; transform-origin: left center; border-right: 1.5px solid var(--accent-bright); }
+    .alt-door-r { right: 0; transform-origin: right center; border-left: 1.5px solid var(--accent-bright); }
 
-    /* Style 4: Diamond Prism Star Rig */
-    .alt-prism-rig {
-      width: 220px;
-      height: 220px;
+    /* RIG 4: Dimensional Layered Brass & Velvet Celestial Astrolabe */
+    .alt-astrolabe-rig {
+      width: min(286px, 80vw);
+      height: min(286px, 80vw);
+      max-width: 320px;
+      max-height: 320px;
       margin: 0 auto;
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
+      transform-style: preserve-3d;
     }
-    .alt-prism-diamond {
-      width: 155px;
-      height: 155px;
-      transform: rotate(45deg);
-      border: 2px solid var(--accent-primary);
-      background: radial-gradient(circle, var(--bg-lift) 0%, var(--bg-base) 100%);
-      box-shadow: 0 0 40px rgba(224, 159, 103, 0.25);
+    .astro-disc-plate {
+      position: absolute;
+      inset: 4%;
+      border-radius: 9999px;
+      background:
+        radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.18) 0%, transparent 55%),
+        radial-gradient(circle, var(--bg-mid) 35%, var(--bg-base) 100%);
+      border: 2px solid var(--accent-bright);
+      box-shadow:
+        0 26px 65px rgba(0, 0, 0, 0.82),
+        inset 0 0 0 6px rgba(0, 0, 0, 0.4),
+        inset 0 0 0 7.5px var(--accent-primary),
+        inset 0 0 36px rgba(0, 0, 0, 0.75);
+    }
+    .astro-ring-outer {
+      position: absolute;
+      inset: 0;
+      animation: spinSlowCW 28s linear infinite;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.55));
+    }
+    .astro-ring-inner {
+      position: absolute;
+      inset: 14%;
+      animation: spinSlowCCW 20s linear infinite;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.55));
+    }
+    @keyframes spinSlowCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinSlowCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
     }
 
-    /* Style 5: Royal Scroll Rig */
+    /* RIG 5: Royal Shahi Farman Scroll with Turned Gold Rollers & Velvet Ribbon */
     .alt-scroll-rig {
-      width: 280px;
-      height: 210px;
+      width: min(334px, 88vw);
       margin: 0 auto;
       position: relative;
-      border-radius: 18px;
-      border: 1.5px solid var(--accent-primary);
-      background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-warm) 100%);
-      color: var(--ink-dark);
-      box-shadow: 0 26px 60px rgba(0, 0, 0, 0.72);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 1.25rem;
+      animation: gentleRigHover 5.5s ease-in-out infinite;
+    }
+    @media (min-width: 640px) {
+      .alt-scroll-rig { width: 400px; }
+    }
+    .scroll-roller-bar {
+      width: 105%;
+      height: 26px;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, #FFF5D6 0%, var(--accent-bright) 28%, var(--accent-primary) 65%, var(--accent-deep) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      box-shadow:
+        0 10px 24px rgba(0, 0, 0, 0.72),
+        inset 0 2px 3px rgba(255, 255, 255, 0.8);
+      position: relative;
+      z-index: 12;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+    }
+    .scroll-roller-finial {
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, var(--bg-lift), var(--bg-base));
+      border: 2px solid var(--accent-bright);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    .scroll-parchment-sheet {
+      width: 90%;
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.75) 0%, transparent 75%),
+        linear-gradient(180deg, var(--parchment-warm) 0%, var(--parchment-light) 18%, var(--parchment-light) 82%, var(--parchment-warm) 100%);
+      color: var(--ink-dark);
+      border-left: 2.5px solid var(--accent-primary);
+      border-right: 2.5px solid var(--accent-primary);
+      box-shadow:
+        inset 0 18px 24px -10px rgba(0, 0, 0, 0.38),
+        inset 0 -18px 24px -10px rgba(0, 0, 0, 0.38),
+        0 22px 48px rgba(0, 0, 0, 0.75);
+      padding: 1.5rem 1.25rem;
+      text-align: center;
+      overflow: hidden;
+    }
+    .scroll-parchment-sheet::before {
+      content: '';
+      position: absolute;
+      inset: 8px 10px;
+      border: 1px solid rgba(224, 159, 103, 0.55);
+      border-radius: 8px;
+      pointer-events: none;
     }
 
     /* Main Content Reveal */
@@ -656,7 +398,7 @@
     }
 
     /* ========================================================= */
-    /* 3. 3D GEOMETRIC BACKGROUND & FLOWER BLAST ANIMATION        */
+    /* 5. 3D GEOMETRIC BACKGROUND & FLOWER BLAST ANIMATION        */
     /* ========================================================= */
     .bg-3d-lattice {
       position: fixed;
@@ -688,7 +430,6 @@
       100% { transform: translate(-50%, -50%) rotateX(46deg) rotateY(14deg) rotateZ(0deg); }
     }
 
-    /* Flower Blast Card Bloom & Text Wave */
     @keyframes flowerBloomPulse {
       0% { transform: scale(1); }
       35% { transform: scale(1.035); }
@@ -720,18 +461,6 @@
       transform: translateY(0);
     }
 
-    .eq-bar {
-      animation: eqWave 1s ease-in-out infinite alternate;
-    }
-    .eq-bar:nth-child(2) { animation-delay: 0.2s; }
-    .eq-bar:nth-child(3) { animation-delay: 0.45s; }
-    .eq-bar:nth-child(4) { animation-delay: 0.15s; }
-
-    @keyframes eqWave {
-      0% { height: 4px; }
-      100% { height: 15px; }
-    }
-
     ::-webkit-scrollbar { width: 6px; }
     ::-webkit-scrollbar-track { background: var(--bg-base); }
     ::-webkit-scrollbar-thumb { background: var(--accent-primary); border-radius: 9999px; }
@@ -740,7 +469,7 @@
 <body class="font-sans antialiased overflow-hidden">
 
   <!-- ========================================================= -->
-  <!-- TOP BAR: ONLY LANGUAGE BUTTONS & MINIMAL CREST ICON       -->
+  <!-- TOP BAR: ONLY 3 LANGUAGE BUTTONS & MINIMAL CREST ICON     -->
   <!-- ========================================================= -->
   <header class="fixed top-3 inset-x-3 sm:top-4 sm:inset-x-5 z-[60] flex items-center justify-between gap-2 pointer-events-none">
     <!-- 3 Language Buttons Only (English, हिन्दी, اردو) -->
@@ -749,125 +478,188 @@
       aria-label="Language Switcher"
       class="pointer-events-auto inline-flex items-center gap-0.5 p-1 rounded-full bg-[#FFF8F2]/95 border border-[#E09F67] shadow-xl backdrop-blur-md"
     >
-      <button type="button" data-lang-btn="en" onclick="changeLanguage('en')" class="lang-pill px-2.5 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase transition-all cursor-pointer">
+      <button type="button" data-lang-btn="en" onclick="changeLanguage('en')" class="lang-pill px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase transition-all cursor-pointer">
         English
       </button>
-      <button type="button" data-lang-btn="hi" onclick="changeLanguage('hi')" class="lang-pill px-2.5 py-1 rounded-full text-xs font-semibold font-hindi transition-all cursor-pointer">
+      <button type="button" data-lang-btn="hi" onclick="changeLanguage('hi')" class="lang-pill px-3 py-1 rounded-full text-xs font-semibold font-hindi transition-all cursor-pointer">
         हिन्दी
       </button>
-      <button type="button" data-lang-btn="ur" onclick="changeLanguage('ur')" class="lang-pill px-2.5 py-1 rounded-full text-xs font-semibold font-urdu leading-none transition-all cursor-pointer">
+      <button type="button" data-lang-btn="ur" onclick="changeLanguage('ur')" class="lang-pill px-3 py-1 rounded-full text-xs font-semibold font-urdu leading-none transition-all cursor-pointer">
         اردو
       </button>
     </div>
 
-    <!-- Minimal Crest Icon Only -->
+    <!-- Minimal Royal Crest Emblem Icon on Top Right -->
     <div
       aria-hidden="true"
-      class="pointer-events-auto w-9 h-9 rounded-full bg-[#FFF8F2]/95 border border-[#E09F67] shadow-xl backdrop-blur-md flex items-center justify-center text-[#9E6230]"
+      class="pointer-events-auto w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#FFF8F2]/95 border border-[#E09F67] shadow-xl backdrop-blur-md flex items-center justify-center"
     >
-      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+      <svg class="w-5 h-5" style="color: var(--accent-deep);" viewBox="0 0 24 24" fill="currentColor">
         <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
       </svg>
     </div>
   </header>
 
   <!-- ========================================================= -->
-  <!-- 5-STYLE RANDOMIZED 3D PORTAL OVERLAY (CHANGES ON REFRESH) -->
+  <!-- 5-STYLE RANDOMIZED 3D ENTRANCE PORTAL                     -->
   <!-- ========================================================= -->
   <div
     id="portalOverlay"
-    class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 select-none"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 pt-14 pb-6 select-none"
     role="dialog"
     aria-modal="true"
     aria-label="Valima Reception Entrance"
   >
-    <!-- Top Bismillah & Random Opening Style Pill -->
-    <div id="portalTopHeader" class="text-center mb-7 sm:mb-9 relative z-20 max-w-md mx-auto">
-      <p class="font-arabic text-2xl sm:text-4xl text-[#FAD7B5] drop-shadow-[0_2px_12px_rgba(250,215,181,0.35)] mb-2" dir="rtl" lang="ar">
+    <!-- Top Bismillah & Active Opening Mode Badge -->
+    <div id="portalTopHeader" class="text-center mb-5 sm:mb-7 relative z-20 max-w-md mx-auto">
+      <p class="font-arabic text-2xl sm:text-4xl text-[#FAD7B5] drop-shadow-[0_2px_12px_rgba(250,215,181,0.38)] mb-1.5" dir="rtl" lang="ar">
         بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
       </p>
-      <p data-i18n="portalTagline" class="lang-badge text-[11px] sm:text-xs uppercase tracking-[0.28em] text-[#FFF8F2]/90 font-semibold">
+      <p data-i18n="portalTagline" class="lang-badge text-[11px] sm:text-xs uppercase tracking-[0.26em] text-[#FFF8F2]/90 font-semibold">
         Valima Reception • 13 · 01 · 2027
       </p>
-      <span id="portalModeBadge" class="inline-block mt-2.5 px-3 py-0.5 rounded-full border border-[#E09F67]/50 bg-black/35 text-[10px] uppercase tracking-[0.22em] text-[#FAD7B5]/90">
-        3D Cube Vortex
-      </span>
     </div>
 
-    <!-- Interactive 3D Stage Hosting 1 of 5 Random Rigs -->
-    <div id="portalRigHost" class="relative z-20 cursor-pointer flex items-center justify-center min-h-[265px] w-full max-w-md">
+    <!-- Interactive 3D Stage Hosting 1 of 5 Realistic Mobile-Optimized Rigs -->
+    <div id="portalRigHost" class="relative z-20 cursor-pointer flex items-center justify-center min-h-[290px] sm:min-h-[345px] w-full max-w-md px-2">
+      <div class="portal-ambient-halo" aria-hidden="true"></div>
 
-      <!-- RIG 1: 3D Rotating Cube -->
-      <div id="rig-cube" class="cube-stage">
+      <!-- RIG 1: Sculpted 3D Jewel-Box Cube Prism -->
+      <div id="rig-cube" class="cube-stage relative z-10">
         <div id="cube3dNode" class="cube-3d">
           <div class="cube-face cube-face-front rounded-2xl">
             <span class="font-arabic text-lg sm:text-xl text-[#FAD7B5]" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ</span>
-            <p data-i18n="cubeCouple" class="lang-display font-display text-lg sm:text-xl font-bold text-[#FFF8F2] mt-2 leading-snug">Faizan &amp; Laiba</p>
-            <span class="text-[10px] tracking-[0.22em] text-[#FAD7B5] mt-2 font-bold">13 · 01 · 2027</span>
+            <div class="w-12 h-[1px] bg-[#FAD7B5]/50 my-2"></div>
+            <p data-i18n="cubeCouple" class="lang-display font-display text-lg sm:text-xl font-bold text-[#FFF8F2] leading-snug">Faizan &amp; Laiba</p>
+            <span class="text-[10px] tracking-[0.24em] text-[#FAD7B5] mt-2 font-bold">13 · 01 · 2027</span>
           </div>
           <div class="cube-face cube-face-back rounded-2xl">
             <p class="font-arabic text-xl text-[#FAD7B5]" dir="rtl" lang="ar">بَارَكَ ٱللَّٰهُ لَكُمَا</p>
             <span class="text-[10px] uppercase tracking-[0.22em] text-[#FFF8F2]/85 mt-2">JK Marriage Hall</span>
           </div>
           <div class="cube-face cube-face-right rounded-2xl">
-            <span class="font-display text-2xl font-bold text-[#FAD7B5]">F &amp; L</span>
-            <span class="text-[10px] uppercase tracking-[0.24em] text-[#FFF8F2]/80 mt-2">Lucknow</span>
+            <div class="w-14 h-14 rounded-full border border-[#FAD7B5]/70 flex items-center justify-center">
+              <span class="font-display text-xl font-bold text-[#FAD7B5]">F&amp;L</span>
+            </div>
+            <span class="text-[10px] uppercase tracking-[0.24em] text-[#FFF8F2]/85 mt-2.5">Lucknow</span>
           </div>
           <div class="cube-face cube-face-left rounded-2xl">
             <span class="font-display text-2xl font-bold text-[#FAD7B5]">13·01</span>
-            <span class="text-[10px] uppercase tracking-[0.24em] text-[#FFF8F2]/80 mt-2">2027</span>
+            <span class="text-[10px] uppercase tracking-[0.24em] text-[#FFF8F2]/85 mt-2">2027</span>
           </div>
           <div class="cube-face cube-face-top rounded-2xl">
-            <svg class="w-10 h-10 text-[#FAD7B5]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
+            <svg class="w-11 h-11 text-[#FAD7B5]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
           </div>
           <div class="cube-face cube-face-bottom rounded-2xl">
-            <svg class="w-10 h-10 text-[#FAD7B5]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
+            <svg class="w-11 h-11 text-[#FAD7B5]" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/></svg>
           </div>
         </div>
       </div>
 
-      <!-- RIG 2: Royal 3D Envelope Fold -->
-      <div id="rig-envelope" class="alt-envelope-rig hidden">
+      <!-- RIG 2: Tactile Velvet Envelope with Gold Foil Liner & Embossed Wax Seal -->
+      <div id="rig-envelope" class="alt-envelope-rig relative z-10 hidden">
         <div class="alt-env-body"></div>
-        <div id="altEnvCard" class="alt-env-card p-4 text-center">
-          <span class="font-arabic text-base sm:text-lg" style="color: var(--accent-deep);" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ</span>
-          <p data-i18n="cubeCouple" class="lang-display font-display text-lg sm:text-xl font-bold mt-1">Faizan &amp; Laiba</p>
-          <span class="text-[10px] tracking-[0.22em] font-bold opacity-75 mt-1">13 · 01 · 2027</span>
+        <div class="alt-env-cavity"></div>
+        <div id="altEnvCard" class="alt-env-card text-center">
+          <span class="font-arabic text-base sm:text-lg" style="color: var(--accent-deep);" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
+          <p data-i18n="cubeCouple" class="lang-display font-display text-lg sm:text-2xl font-bold mt-1">Faizan &amp; Laiba</p>
+          <span class="text-[10px] tracking-[0.22em] font-bold opacity-80 mt-1">13 · 01 · 2027 • Lucknow</span>
         </div>
-        <div id="altEnvFlap" class="alt-env-flap"></div>
-        <div class="absolute left-1/2 top-[54%] -translate-x-1/2 -translate-y-1/2 w-14 h-14 rounded-full border-2 border-[#FAD7B5] flex items-center justify-center z-20 shadow-xl" style="background: var(--bg-mid);">
-          <span class="font-display text-sm font-bold text-[#FAD7B5]">F&amp;L</span>
+        <div class="alt-env-pocket">
+          <div class="absolute inset-0" style="clip-path: polygon(0 0, 54% 52%, 0 100%); background: linear-gradient(125deg, var(--bg-lift) 0%, var(--bg-base) 100%);"></div>
+          <div class="absolute inset-0" style="clip-path: polygon(100% 0, 46% 52%, 100% 100%); background: linear-gradient(235deg, var(--bg-lift) 0%, var(--bg-base) 100%);"></div>
+          <div class="absolute inset-0" style="clip-path: polygon(0 100%, 50% 44%, 100% 100%); background: linear-gradient(0deg, var(--bg-base) 0%, var(--bg-mid) 100%); filter: drop-shadow(0 -6px 10px rgba(0,0,0,0.6));"></div>
+          <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <polyline points="0,100 50,44 100,100" fill="none" stroke="rgba(250, 215, 181, 0.82)" stroke-width="0.7" />
+            <rect x="2" y="2.5" width="96" height="95" rx="4" fill="none" stroke="rgba(250, 215, 181, 0.42)" stroke-width="0.5" />
+          </svg>
         </div>
-      </div>
-
-      <!-- RIG 3: Twin Palace Doors -->
-      <div id="rig-doors" class="alt-doors-rig hidden">
-        <div class="absolute inset-0 flex flex-col items-center justify-center text-center p-5 bg-gradient-to-b from-[#FFF8F2] to-[#F4E4D8] text-[#2B1320]">
-          <p class="font-arabic text-lg" style="color: var(--accent-deep);" dir="rtl" lang="ar">بَارَكَ ٱللَّٰهُ لَكُمَا</p>
-          <p data-i18n="cubeCouple" class="lang-display font-display text-xl font-bold mt-1">Faizan &amp; Laiba</p>
+        <div id="altEnvFlap" class="alt-env-flap">
+          <div class="alt-env-flap-front">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <polyline points="0,0 50,57 100,0" fill="none" stroke="rgba(250, 215, 181, 0.92)" stroke-width="0.85" />
+            </svg>
+          </div>
+          <div class="alt-env-flap-back"></div>
         </div>
-        <div id="altDoorLeft" class="alt-door-panel alt-door-l"></div>
-        <div id="altDoorRight" class="alt-door-panel alt-door-r"></div>
-        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full border-2 border-[#FAD7B5] flex items-center justify-center z-20 shadow-xl" style="background: var(--bg-base);">
-          <span class="font-display text-base font-bold text-[#FAD7B5]">F&amp;L</span>
-        </div>
-      </div>
-
-      <!-- RIG 4: Prism Diamond Star Burst -->
-      <div id="rig-prism" class="alt-prism-rig hidden">
-        <div id="altPrismDiamond" class="alt-prism-diamond flex items-center justify-center">
-          <div class="-rotate-45 text-center px-3">
-            <span class="font-arabic text-base text-[#FAD7B5]" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ</span>
-            <p data-i18n="cubeCouple" class="lang-display font-display text-base sm:text-lg font-bold text-[#FFF8F2] mt-1">Faizan &amp; Laiba</p>
+        <div id="altEnvSeal" class="luxury-wax-seal absolute left-1/2 top-[55%] -translate-x-1/2 -translate-y-1/2 w-[72px] h-[72px] sm:w-20 sm:h-20 rounded-full flex items-center justify-center z-20">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border border-[#2B1320]/45 flex flex-col items-center justify-center">
+            <span class="font-display text-sm sm:text-base font-bold text-[#1D0B16]">F&amp;L</span>
+            <span class="text-[7px] uppercase tracking-widest font-bold text-[#1D0B16]/80">2027</span>
           </div>
         </div>
       </div>
 
-      <!-- RIG 5: Royal Scroll Ascent -->
-      <div id="rig-scroll" class="alt-scroll-rig hidden text-center">
-        <span class="font-arabic text-lg sm:text-xl" style="color: var(--accent-deep);" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
-        <p data-i18n="cubeCouple" class="lang-display font-display text-xl sm:text-2xl font-bold mt-2">Faizan &amp; Laiba</p>
-        <span class="text-[11px] uppercase tracking-[0.24em] font-bold opacity-80 mt-2">13 · 01 · 2027 • Lucknow</span>
+      <!-- RIG 3: Carved Mughal Palace Archway & Ornate Doors -->
+      <div id="rig-doors" class="alt-doors-rig relative z-10 hidden">
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center p-6" style="background: radial-gradient(circle, var(--parchment-light) 0%, var(--parchment-warm) 100%); color: var(--ink-dark);">
+          <p class="font-arabic text-lg sm:text-xl" style="color: var(--accent-deep);" dir="rtl" lang="ar">بَارَكَ ٱللَّٰهُ لَكُمَا</p>
+          <p data-i18n="cubeCouple" class="lang-display font-display text-xl sm:text-2xl font-bold mt-1.5">Faizan &amp; Laiba</p>
+          <span class="text-[10px] uppercase tracking-[0.22em] font-bold opacity-80 mt-1.5">13 · 01 · 2027 • Lucknow</span>
+        </div>
+        <div id="altDoorLeft" class="alt-door-panel alt-door-l overflow-hidden">
+          <svg class="w-full h-full text-[#FAD7B5]/65" viewBox="0 0 100 240" fill="none" preserveAspectRatio="none">
+            <rect x="8" y="14" width="84" height="212" rx="4" stroke="currentColor" stroke-width="1.1"/>
+            <rect x="14" y="20" width="72" height="200" rx="2" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 3"/>
+            <path d="M14 78 C34 56, 66 56, 86 78" stroke="currentColor" stroke-width="1"/>
+            <circle cx="50" cy="126" r="26" stroke="currentColor" stroke-width="0.9"/>
+            <polygon points="50,94 59,117 82,126 59,135 50,158 41,135 18,126 41,117" stroke="currentColor" stroke-width="0.8"/>
+          </svg>
+        </div>
+        <div id="altDoorRight" class="alt-door-panel alt-door-r overflow-hidden">
+          <svg class="w-full h-full text-[#FAD7B5]/65" viewBox="0 0 100 240" fill="none" preserveAspectRatio="none">
+            <rect x="8" y="14" width="84" height="212" rx="4" stroke="currentColor" stroke-width="1.1"/>
+            <rect x="14" y="20" width="72" height="200" rx="2" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 3"/>
+            <path d="M14 78 C34 56, 66 56, 86 78" stroke="currentColor" stroke-width="1"/>
+            <circle cx="50" cy="126" r="26" stroke="currentColor" stroke-width="0.9"/>
+            <polygon points="50,94 59,117 82,126 59,135 50,158 41,135 18,126 41,117" stroke="currentColor" stroke-width="0.8"/>
+          </svg>
+        </div>
+        <div id="altDoorLock" class="luxury-wax-seal absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[72px] h-[72px] sm:w-20 sm:h-20 rounded-full flex items-center justify-center z-20">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border border-[#2B1320]/45 flex flex-col items-center justify-center">
+            <span class="font-display text-sm sm:text-base font-bold text-[#1D0B16]">F&amp;L</span>
+            <span class="text-[7px] uppercase tracking-widest font-bold text-[#1D0B16]/80">13·01</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIG 4: Dimensional Layered Brass & Velvet Celestial Astrolabe -->
+      <div id="rig-astrolabe" class="alt-astrolabe-rig relative z-10 hidden">
+        <div class="astro-disc-plate"></div>
+        <svg id="astroOuterSvg" class="astro-ring-outer w-full h-full text-[#FAD7B5]/85" viewBox="0 0 240 240" fill="none">
+          <circle cx="120" cy="120" r="114" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4"/>
+          <rect x="38" y="38" width="164" height="164" stroke="currentColor" stroke-width="1.4"/>
+          <rect x="38" y="38" width="164" height="164" stroke="currentColor" stroke-width="1.4" transform="rotate(45 120 120)"/>
+        </svg>
+        <svg id="astroInnerSvg" class="astro-ring-inner w-[74%] h-[74%] text-[#FAD7B5]" viewBox="0 0 200 200" fill="none">
+          <polygon points="100,8 124,76 192,100 124,124 100,192 76,124 8,100 76,76" stroke="currentColor" stroke-width="1.5" fill="rgba(0,0,0,0.32)"/>
+          <polygon points="100,8 124,76 192,100 124,124 100,192 76,124 8,100 76,76" stroke="currentColor" stroke-width="1.5" transform="rotate(45 100 100)"/>
+        </svg>
+        <div id="astroCoreMedallion" class="relative z-10 w-36 h-36 sm:w-44 sm:h-44 rounded-full border-2 border-[#FAD7B5] flex flex-col items-center justify-center p-3 text-center shadow-2xl" style="background: radial-gradient(circle at 35% 30%, var(--bg-lift) 0%, var(--bg-base) 100%); box-shadow: 0 12px 30px rgba(0,0,0,0.85), inset 0 0 0 4px rgba(0,0,0,0.35);">
+          <span class="font-arabic text-base text-[#FAD7B5]" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ</span>
+          <p data-i18n="cubeCouple" class="lang-display font-display text-base sm:text-lg font-bold text-[#FFF8F2] mt-1 leading-snug">Faizan &amp; Laiba</p>
+          <span class="text-[9px] tracking-[0.22em] text-[#FAD7B5] font-bold mt-1">13 · 01 · 2027</span>
+        </div>
+      </div>
+
+      <!-- RIG 5: Royal Shahi Farman Scroll with Turned Gold Rollers -->
+      <div id="rig-scroll" class="alt-scroll-rig relative z-10 hidden">
+        <div id="scrollTopRoller" class="scroll-roller-bar">
+          <span class="scroll-roller-finial"></span>
+          <span class="scroll-roller-finial"></span>
+        </div>
+        <div id="scrollSheetBody" class="scroll-parchment-sheet">
+          <span class="font-arabic text-lg sm:text-xl" style="color: var(--accent-deep);" dir="rtl" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</span>
+          <p data-i18n="cubeCouple" class="lang-display font-display text-xl sm:text-2xl font-bold mt-2">Faizan &amp; Laiba</p>
+          <p data-i18n="receptionBanner" class="lang-badge text-[10px] uppercase tracking-[0.18em] font-bold opacity-80 mt-1.5">YOU ARE INVITED TO THE RECEPTION OF</p>
+          <div class="mt-2.5 inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#E09F67]/70 bg-white/65">
+            <span class="text-[11px] uppercase tracking-[0.22em] font-bold">13 · 01 · 2027 • Lucknow</span>
+          </div>
+        </div>
+        <div id="scrollBottomRoller" class="scroll-roller-bar">
+          <span class="scroll-roller-finial"></span>
+          <span class="scroll-roller-finial"></span>
+        </div>
       </div>
 
     </div>
@@ -909,7 +701,7 @@
     <!-- SPLIT HERO: LEFT PARCHMENT INVITATION / RIGHT ARCHITECTURAL VENUE & COUNTDOWN -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-stretch mb-10 sm:mb-14">
 
-      <!-- Left Column (7 cols): Editorial Invitation Card (Single Couple Heading) -->
+      <!-- Left Column (7 cols): Editorial Invitation Card -->
       <div class="lg:col-span-7 flex">
         <div data-tilt-panel class="editorial-parchment-panel rounded-[2rem] p-6 sm:p-10 md:p-12 w-full flex flex-col justify-between text-center overflow-hidden">
 
@@ -932,7 +724,7 @@
             </p>
 
             <div class="mt-5">
-              <span data-i18n="receptionBanner" class="lang-badge editorial-btn inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs uppercase tracking-[0.25em] font-bold text-animate-in" style="animation-delay: 0.14s;">
+              <span data-i18n="receptionBanner" class="lang-badge editorial-btn inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs uppercase tracking-[0.22em] font-bold text-animate-in" style="animation-delay: 0.14s;">
                 YOU ARE INVITED TO THE RECEPTION OF
               </span>
               <h1 data-i18n="coupleNames" class="lang-display font-display text-3xl sm:text-5xl font-bold mt-4 editorial-ink-text leading-tight animate-float-name">
@@ -948,7 +740,7 @@
 
           <div class="relative z-10 my-6">
             <p data-i18n="inviteBlessingLine" class="lang-serif font-serif italic text-lg sm:text-xl opacity-90 max-w-lg mx-auto leading-relaxed text-animate-in" style="animation-delay: 0.2s;">
-              With the blessings of Allah ﷻ, we cordially invite you to the Nikah of
+              With the blessings of Allah ﷻ, we cordially invite you to the Nikah &amp; Reception of
             </p>
 
             <div class="mt-5 space-y-3">
@@ -1168,18 +960,102 @@
 
   </main>
 
-  <!-- Hidden YouTube Player Host for Random Playlist Playback -->
-  <div id="ytPlaylistPlayerHost" class="fixed -left-[9999px] -top-[9999px] w-1 h-1 opacity-0 pointer-events-none" aria-hidden="true"></div>
-
   <!-- Particle & Flower Blast Canvas -->
   <canvas id="celebrationCanvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
 
   <!-- ========================================================= -->
   <!-- JAVASCRIPT: 3 LANGUAGES, RANDOM PALETTES & 5 OPENINGS,       -->
-  <!-- FLOWER BLAST DU'A & RANDOM PLAYLIST MUSIC                 -->
+  <!-- FLOWER BLAST DU'A & SLOW AMBIENT SYNTHESIZED MUSIC        -->
   <!-- ========================================================= -->
   <script>
-    let currentLang = 'en';
+    // ---------------------------------------------------------
+    // SLOW AMBIENT WEDDING HARP & PAD MELODY (WEB AUDIO API)
+    // ---------------------------------------------------------
+    let audioCtx = null;
+    let playingAudio = false;
+    let melTimer = null;
+    let stepIdx = 0;
+
+    // Soothing, slow-tempo D-Major / Hijaz-inspired serene notes
+    const scaleNotes = [
+      293.66, 369.99, 440.00, 587.33, 659.25, 587.33, 440.00, 369.99,
+      329.63, 440.00, 493.88, 659.25, 739.99, 659.25, 493.88, 369.99
+    ];
+
+    function ensureAudio() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function pluckNote(freq, vol = 0.028, dur = 3.8) {
+      const ctx = ensureAudio();
+      if (!ctx || ctx.state !== 'running') return;
+      const now = ctx.currentTime;
+      const o1 = ctx.createOscillator();
+      const o2 = ctx.createOscillator();
+      const g = ctx.createGain();
+      const h = ctx.createGain();
+
+      o1.type = 'sine';
+      o1.frequency.setValueAtTime(freq, now);
+      o2.type = 'triangle';
+      o2.frequency.setValueAtTime(freq * 0.5, now);
+
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.exponentialRampToValueAtTime(vol, now + 0.35);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      h.gain.setValueAtTime(0.18, now);
+
+      o1.connect(g);
+      o2.connect(h);
+      h.connect(g);
+      g.connect(ctx.destination);
+
+      o1.start(now);
+      o2.start(now);
+      o1.stop(now + dur + 0.08);
+      o2.stop(now + dur + 0.08);
+    }
+
+    function playChime(freqs = [523.25, 659.25, 783.99, 1046.5]) {
+      ensureAudio();
+      freqs.forEach((f, idx) => setTimeout(() => pluckNote(f, 0.032, 2.4), idx * 120));
+    }
+
+    function runSlowMelody() {
+      const ctx = ensureAudio();
+      if (!ctx) return;
+      if (ctx.state === 'suspended') {
+        ctx.resume().then(() => {
+          if (playingAudio && !melTimer) runSlowMelody();
+        }).catch(() => {});
+        return;
+      }
+
+      clearInterval(melTimer);
+      pluckNote(scaleNotes[stepIdx % scaleNotes.length]);
+      stepIdx++;
+      melTimer = setInterval(() => {
+        if (!playingAudio) return;
+        pluckNote(scaleNotes[stepIdx % scaleNotes.length]);
+        stepIdx++;
+      }, 1350);
+    }
+
+    function startAudio() {
+      playingAudio = true;
+      runSlowMelody();
+    }
+
+    // ---------------------------------------------------------
+    // 5-STYLE RANDOMIZED PORTAL ENTRANCE & PARALLAX
+    // ---------------------------------------------------------
     const palettes = [
       'royal_plum_copper',
       'midnight_teal_brass',
@@ -1187,20 +1063,285 @@
       'imperial_forest_ivory',
       'royal_indigo_amber'
     ];
-    let activePalette = 'royal_plum_copper';
+
+    const openingModes = [
+      { id: 'cube', label: '3D Cube Vortex' },
+      { id: 'envelope', label: 'Royal Velvet Envelope' },
+      { id: 'doors', label: 'Mughal Palace Doors' },
+      { id: 'astrolabe', label: 'Celestial Astrolabe Star' },
+      { id: 'scroll', label: 'Imperial Parchment Scroll' }
+    ];
+
+    let activeOpeningMode = 'cube';
+
+    function applyPalette(paletteName) {
+      if (!palettes.includes(paletteName)) return;
+      document.documentElement.setAttribute('data-palette', paletteName);
+    }
+
+    function pickRandomPalette() {
+      const current = document.documentElement.getAttribute('data-palette');
+      const pool = palettes.filter((p) => p !== current);
+      const chosen = pool[Math.floor(Math.random() * pool.length)] || palettes[0];
+      applyPalette(chosen);
+    }
+
+    function selectRandomOpeningMode() {
+      const pool = openingModes.filter((m) => m.id !== activeOpeningMode);
+      const chosen = pool[Math.floor(Math.random() * pool.length)] || openingModes[0];
+      activeOpeningMode = chosen.id;
+
+      openingModes.forEach((m) => {
+        const rigEl = document.getElementById(`rig-${m.id}`);
+        if (rigEl) {
+          rigEl.classList.toggle('hidden', m.id !== chosen.id);
+        }
+      });
+
+      const badgeEl = document.getElementById('portalModeBadge');
+      if (badgeEl) {
+        badgeEl.textContent = chosen.label;
+      }
+    }
+
+    (function initPortalAnd3D() {
+      const overlay = document.getElementById('portalOverlay');
+      const rigHost = document.getElementById('portalRigHost');
+      const enterBtn = document.getElementById('enterInvitationBtn');
+      const topHeader = document.getElementById('portalTopHeader');
+      const bottomPrompt = document.getElementById('portalBottomPrompt');
+      const mainApp = document.getElementById('mainEditorialApp');
+      let transitioning = false;
+
+      function applyRandomEntryState() {
+        pickRandomPalette();
+        selectRandomOpeningMode();
+        stepIdx = Math.floor(Math.random() * scaleNotes.length);
+        startAudio();
+      }
+
+      // Immediately randomize on load/refresh
+      applyRandomEntryState();
+
+      window.addEventListener('pageshow', (ev) => {
+        if (ev.persisted) {
+          applyRandomEntryState();
+        }
+      });
+
+      function unlockOnce() {
+        if (!playingAudio || !melTimer) {
+          startAudio();
+        }
+        window.removeEventListener('pointerdown', unlockOnce);
+      }
+      window.addEventListener('pointerdown', unlockOnce, { passive: true });
+
+      function replayInsideTextAnimations() {
+        document.querySelectorAll('.text-animate-in').forEach((el) => {
+          el.style.animation = 'none';
+          void el.offsetWidth;
+          el.style.animation = '';
+        });
+      }
+
+      function triggerPortalEntry(e) {
+        if (e) e.stopPropagation();
+        if (transitioning || !overlay || overlay.classList.contains('portal-hidden')) return;
+        transitioning = true;
+
+        stepIdx = Math.floor(Math.random() * scaleNotes.length);
+        startAudio();
+        playChime([440, 554.37, 659.25, 880]);
+
+        const rect = rigHost ? rigHost.getBoundingClientRect() : { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0, height: 0 };
+        burstFlowersAndSparkles(rect.left + rect.width / 2, rect.top + rect.height / 2, 26);
+
+        if (topHeader) {
+          topHeader.animate(
+            [{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(-14px)' }],
+            { duration: 450, easing: 'ease-out', fill: 'forwards' }
+          );
+        }
+        if (bottomPrompt) {
+          bottomPrompt.animate(
+            [{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(14px)' }],
+            { duration: 450, easing: 'ease-out', fill: 'forwards' }
+          );
+        }
+
+        if (activeOpeningMode === 'cube') {
+          const cube = document.getElementById('cube3dNode');
+          if (cube) {
+            cube.classList.add('paused-spin');
+            cube.animate(
+              [
+                { transform: 'rotateX(-18deg) rotateY(25deg) scale(1)', opacity: 1 },
+                { transform: 'rotateX(160deg) rotateY(420deg) scale(2.1)', opacity: 0 }
+              ],
+              { duration: 1150, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+            );
+          }
+        } else if (activeOpeningMode === 'envelope') {
+          const flap = document.getElementById('altEnvFlap');
+          const card = document.getElementById('altEnvCard');
+          const seal = document.getElementById('altEnvSeal');
+          if (seal) {
+            seal.animate(
+              [{ transform: 'translate(-50%, -50%) scale(1)', opacity: 1 }, { transform: 'translate(-50%, -60%) scale(1.2)', opacity: 0 }],
+              { duration: 380, easing: 'ease-out', fill: 'forwards' }
+            );
+          }
+          if (flap) {
+            flap.animate(
+              [{ transform: 'rotateX(0deg)' }, { transform: 'rotateX(180deg)' }],
+              { duration: 600, delay: 140, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+            );
+          }
+          if (card) {
+            card.animate(
+              [
+                { transform: 'translateY(12px) scale(0.95)', opacity: 0 },
+                { transform: 'translateY(-20px) scale(1)', opacity: 1, offset: 0.35 },
+                { transform: 'translateY(-115px) scale(1.16)', opacity: 0, offset: 1 }
+              ],
+              { duration: 920, delay: 320, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+            );
+          }
+        } else if (activeOpeningMode === 'doors') {
+          const dl = document.getElementById('altDoorLeft');
+          const dr = document.getElementById('altDoorRight');
+          const lock = document.getElementById('altDoorLock');
+          if (lock) {
+            lock.animate(
+              [{ transform: 'translate(-50%, -50%) scale(1) rotate(0deg)', opacity: 1 }, { transform: 'translate(-50%, -50%) scale(1.25) rotate(180deg)', opacity: 0 }],
+              { duration: 420, easing: 'ease-out', fill: 'forwards' }
+            );
+          }
+          if (dl) {
+            dl.animate(
+              [{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-118deg)' }],
+              { duration: 950, delay: 150, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+            );
+          }
+          if (dr) {
+            dr.animate(
+              [{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(118deg)' }],
+              { duration: 950, delay: 150, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+            );
+          }
+        } else if (activeOpeningMode === 'astrolabe') {
+          const outer = document.getElementById('astroOuterSvg');
+          const inner = document.getElementById('astroInnerSvg');
+          const core = document.getElementById('astroCoreMedallion');
+          if (outer) {
+            outer.animate(
+              [{ transform: 'scale(1) rotate(0deg)', opacity: 1 }, { transform: 'scale(2.1) rotate(180deg)', opacity: 0 }],
+              { duration: 1000, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+            );
+          }
+          if (inner) {
+            inner.animate(
+              [{ transform: 'scale(1) rotate(0deg)', opacity: 1 }, { transform: 'scale(1.85) rotate(-180deg)', opacity: 0 }],
+              { duration: 950, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+            );
+          }
+          if (core) {
+            core.animate(
+              [{ transform: 'scale(1)', opacity: 1 }, { transform: 'scale(1.55)', opacity: 0 }],
+              { duration: 900, delay: 120, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+            );
+          }
+        } else if (activeOpeningMode === 'scroll') {
+          const topR = document.getElementById('scrollTopRoller');
+          const botR = document.getElementById('scrollBottomRoller');
+          const sheet = document.getElementById('scrollSheetBody');
+          if (topR) {
+            topR.animate(
+              [{ transform: 'translateY(0)', opacity: 1 }, { transform: 'translateY(-110px)', opacity: 0 }],
+              { duration: 850, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+            );
+          }
+          if (botR) {
+            botR.animate(
+              [{ transform: 'translateY(0)', opacity: 1 }, { transform: 'translateY(110px)', opacity: 0 }],
+              { duration: 850, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+            );
+          }
+          if (sheet) {
+            sheet.animate(
+              [{ transform: 'scaleY(1) scaleX(1)', opacity: 1 }, { transform: 'scaleY(1.38) scaleX(1.12)', opacity: 0 }],
+              { duration: 900, delay: 80, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+            );
+          }
+        }
+
+        setTimeout(() => {
+          if (mainApp) mainApp.classList.remove('portal-locked');
+          overlay.classList.add('portal-hidden');
+          document.body.classList.remove('overflow-hidden');
+          replayInsideTextAnimations();
+          transitioning = false;
+        }, 950);
+      }
+
+      if (rigHost) rigHost.addEventListener('click', triggerPortalEntry);
+      if (enterBtn) enterBtn.addEventListener('click', triggerPortalEntry);
+
+      // 3D Background Lattice Parallax
+      const tiltLayer = document.getElementById('bgTiltLayer');
+      if (tiltLayer) {
+        window.addEventListener('mousemove', (e) => {
+          const nx = (e.clientX / window.innerWidth - 0.5) * 2;
+          const ny = (e.clientY / window.innerHeight - 0.5) * 2;
+          tiltLayer.style.transform = `translate3d(${-nx * 14}px, ${-ny * 14}px, 0) rotateX(${ny * 3}deg) rotateY(${-nx * 3}deg)`;
+        }, { passive: true });
+      }
+
+      // Subtle 3D tilt on editorial card
+      document.querySelectorAll('[data-tilt-panel]').forEach((panel) => {
+        panel.addEventListener('mousemove', (e) => {
+          const r = panel.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          panel.style.transform = `perspective(1200px) rotateX(${-y * 3.5}deg) rotateY(${x * 3.5}deg)`;
+        });
+        panel.addEventListener('mouseleave', () => {
+          panel.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg)';
+        });
+      });
+
+      // Scroll reveal observer
+      const revealEls = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-shown');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach((el) => obs.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-shown'));
+      }
+    })();
+
+    // ---------------------------------------------------------
+    // 3 LANGUAGES DICTIONARY (EN / HI / UR)
+    // ---------------------------------------------------------
+    let currentLang = 'en';
 
     const copyDict = {
       en: {
         portalTagline: "Valima Reception • 13 · 01 · 2027",
         cubeCouple: "Faizan & Laiba",
         enterPrompt: "Tap to Open Reception Invitation",
-        btnReplay: "Opening",
-        btnMusic: "Music",
-        btnPlaying: "Playing",
         bismillahSub: "In the name of Allah, the Most Gracious, the Most Merciful",
         receptionBanner: "YOU ARE INVITED TO THE RECEPTION OF",
         coupleNames: "Faizan & Laiba",
-        inviteBlessingLine: "With the blessings of Allah ﷻ, we cordially invite you to the Nikah of",
+        inviteBlessingLine: "With the blessings of Allah ﷻ, we cordially invite you to the Nikah & Reception of",
         groomName: "Mohammad Faizan Khan",
         sonOf: "Son of ",
         groomFather: "Mohammad Aslam Khan",
@@ -1226,28 +1367,22 @@
         surahQuote: "“And among His signs is that He created for you spouses from among yourselves, that you may find tranquillity in them; and He placed between you affection and mercy.”",
         surahCite: "Surah Ar-Rum 30:21",
         btnDuaCouple: "Make Dua for the couple",
-        duaInitial: "Ameen • Tap for a flower-blessed du'a",
-        duaCounter: (n) => `Ameen • ${n} Flower-Blessed Du'as Sent`,
+        duaHintInitial: "Ameen • Tap for a flower-blessed du'a",
+        duaHintCount: (n) => `Ameen • ${n} Flower Blessings Sent for Faizan & Laiba`,
         rsvpTitle: "RSVP",
         rsvpPerson1: "Mohammad Aslam Khan",
         rsvpPerson2: "Mohammad Waris Khan",
         rsvpFamily: "& all friends and family",
-        coupleBlessingFooter: "May Allah bless the couple",
-        toastMusicOn: "Random royal playlist music enabled",
-        toastMusicOff: "Music paused",
-        toastCalendar: "Calendar event (.ics) downloaded"
+        coupleBlessingFooter: "May Allah bless the couple"
       },
       hi: {
         portalTagline: "दावत-ए-वलीमा • 13 · 01 · 2027",
         cubeCouple: "फ़ैज़ान और लाइबा",
         enterPrompt: "निमंत्रण खोलने के लिए स्पर्श करें",
-        btnReplay: "प्रवेश",
-        btnMusic: "संगीत",
-        btnPlaying: "बज रहा है",
         bismillahSub: "अल्लाह के नाम से जो बड़ा मेहरबान और निहायत रहम वाला है",
         receptionBanner: "आपको दावत-ए-वलीमा में सादर आमंत्रित किया जाता है",
         coupleNames: "फ़ैज़ान और लाइबा",
-        inviteBlessingLine: "अल्लाह ﷻ की रहमत और बरकत से, हम आपको निकाह में सादर आमंत्रित करते हैं",
+        inviteBlessingLine: "अल्लाह ﷻ की रहमत और बरकत से, हम आपको निकाह और दावत-ए-वलीमा में सादर आमंत्रित करते हैं",
         groomName: "मोहम्मद फ़ैज़ान ख़ान",
         sonOf: "सुपुत्र ",
         groomFather: "मोहम्मद असलम ख़ान",
@@ -1273,28 +1408,22 @@
         surahQuote: "“और उसकी निशानियों में से है कि उसने तुम्हारे लिए तुम्हीं में से जीवनसाथी बनाए ताकि तुम उनसे सुकून पाओ, और तुम्हारे बीच मोहब्बत और रहमत पैदा कर दी।”",
         surahCite: "सूरह अर-रूम 30:21",
         btnDuaCouple: "जोड़े के लिए दुआ करें",
-        duaInitial: "आमीन • फूलों की दुआ के लिए स्पर्श करें",
-        duaCounter: (n) => `आमीन • फ़ैज़ान और लाइबा के लिए ${n} दुआएं भेजी गईं`,
+        duaHintInitial: "आमीन • फूलों भरी दुआ के लिए स्पर्श करें",
+        duaHintCount: (n) => `आमीन • फ़ैज़ान और लाइबा के लिए ${n} दुआएं भेजी गईं`,
         rsvpTitle: "दर्शनाभिलाषी (RSVP)",
         rsvpPerson1: "मोहम्मद असलम ख़ान",
         rsvpPerson2: "मोहम्मद वारिस ख़ान",
         rsvpFamily: "एवं समस्त मित्रगण व परिवार",
-        coupleBlessingFooter: "अल्लाह इस जोड़े को अपनी रहमतों से नवाज़े",
-        toastMusicOn: "शाही संगीत प्लेलिस्ट शुरू हो गई है",
-        toastMusicOff: "संगीत रोक दिया गया है",
-        toastCalendar: "कैलेंडर फ़ाइल (.ics) डाउनलोड हो गई"
+        coupleBlessingFooter: "अल्लाह इस जोड़े को अपनी रहमतों से नवाज़े"
       },
       ur: {
         portalTagline: "دعوتِ ولیمہ • 13 · 01 · 2027",
         cubeCouple: "فیضان اور لائبہ",
         enterPrompt: "دعوت نامہ کھولنے کے لیے کلک کریں",
-        btnReplay: "آغاز",
-        btnMusic: "نغمہ",
-        btnPlaying: "جاری ہے",
         bismillahSub: "اللہ کے نام سے شروع جو نہایت مہربان رحم والا ہے",
         receptionBanner: "آپ کو تقریبِ ولیمہ میں شرکت کی پُر خلوص دعوت دی جاتی ہے",
         coupleNames: "فیضان اور لائبہ",
-        inviteBlessingLine: "اللہ ﷻ کے فضل و کرم سے، ہم آپ کو نکاح میں شرکت کی پُر خلوص دعوت دیتے ہیں",
+        inviteBlessingLine: "اللہ ﷻ کے فضل و کرم سے، ہم آپ کو نکاح اور دعوتِ ولیمہ میں شرکت کی پُر خلوص دعوت دیتے ہیں",
         groomName: "محمد فیضان خان",
         sonOf: "ابنِ ",
         groomFather: "محمد اسلم خان",
@@ -1320,782 +1449,257 @@
         surahQuote: "”اور اس کی نشانیوں میں سے ہے کہ اس نے تمہارے لیے تمہاری ہی جنس سے جوڑے بنائے تاکہ تم ان سے سکون حاصل کرو اور تمہارے درمیان محبت اور رحمت پیدا کر دی۔“",
         surahCite: "سورۃ الروم 30:21",
         btnDuaCouple: "جوڑے کے لیے دعا کریں",
-        duaInitial: "آمین • پھولوں بھری دعا کے لیے کلک کریں",
-        duaCounter: (n) => `آمین • فیضان اور لائبہ کے لیے ${n} دعائیں بھیجی گئیں`,
+        duaHintInitial: "آمین • پھولوں بھری دعا کے لیے کلک کریں",
+        duaHintCount: (n) => `آمین • فیضان اور لائبہ کے لیے ${n} دعائیں بھیجی گئیں`,
         rsvpTitle: "منتظرِ قدوم (RSVP)",
         rsvpPerson1: "محمد اسلم خان",
         rsvpPerson2: "محمد وارث خان",
         rsvpFamily: "اور تمام دوست و احباب و اہلِ خانہ",
-        coupleBlessingFooter: "اللہ اس جوڑے کو برکت عطا فرمائے",
-        toastMusicOn: "شاہی نغمہ پلے لسٹ شروع ہو گئی ہے",
-        toastMusicOff: "نغمہ روک دیا گیا ہے",
-        toastCalendar: "کیلنڈر ایونٹ (.ics) ڈاؤن لوڈ ہو گیا"
+        coupleBlessingFooter: "اللہ اس جوڑے کو برکت عطا فرمائے"
       }
     };
 
-    function applyPalette(paletteName) {
-      if (!palettes.includes(paletteName)) return;
-      activePalette = paletteName;
-      document.documentElement.setAttribute('data-palette', paletteName);
-    }
-
-    function pickRandomPalette(excludeCurrent = true) {
-      const pool = excludeCurrent && palettes.length > 1
-        ? palettes.filter((p) => p !== activePalette)
-        : palettes;
-      const choice = pool[Math.floor(Math.random() * pool.length)];
-      applyPalette(choice);
-    }
-
-    function notifyBanner() {
-      // Top banners suppressed per clean UI preference
-    }
-
     // ---------------------------------------------------------
-    // RANDOM YOUTUBE PLAYLIST PLAYER + WEB AUDIO FALLBACK
-    // Playlist: https://youtube.com/playlist?list=PLKqX9tEhgjeaqBzvPfRT4WZ_lLPc4gNfK&si=8U-HYW6QZGiWRtds
-    // ---------------------------------------------------------
-    const PLAYLIST_ID = 'PLKqX9tEhgjeaqBzvPfRT4WZ_lLPc4gNfK';
-    const PLAYLIST_URL = 'https://youtube.com/playlist?list=PLKqX9tEhgjeaqBzvPfRT4WZ_lLPc4gNfK&si=8U-HYW6QZGiWRtds';
-
-    let audioCtx = null;
-    let playingAudio = false;
-    let melTimer = null;
-    let stepIdx = 0;
-    let ytPlayer = null;
-    let ytReady = false;
-    let pendingPlay = false;
-    let playlistSize = 10;
-    let prevTrackIdx = -1;
-
-    const scaleNotes = [
-      293.66, 369.99, 440.00, 587.33, 659.25, 587.33, 440.00, 369.99,
-      329.63, 440.00, 493.88, 659.25, 739.99, 659.25, 493.88, 369.99
-    ];
-
-    function ensureAudio() {
-      if (!audioCtx) {
-        const Ctx = window.AudioContext || window.webkitAudioContext;
-        if (Ctx) audioCtx = new Ctx();
-      }
-      if (audioCtx && audioCtx.state === 'suspended') {
-        audioCtx.resume().catch(() => {});
-      }
-      return audioCtx;
-    }
-
-    function pluckNote(freq, vol = 0.035, dur = 2.2) {
-      const ctx = ensureAudio();
-      if (!ctx || ctx.state !== 'running') return;
-      const now = ctx.currentTime;
-      const o1 = ctx.createOscillator();
-      const o2 = ctx.createOscillator();
-      const g = ctx.createGain();
-      const h = ctx.createGain();
-
-      o1.type = 'sine';
-      o1.frequency.setValueAtTime(freq, now);
-      o2.type = 'triangle';
-      o2.frequency.setValueAtTime(freq * 2, now);
-
-      g.gain.setValueAtTime(0.0001, now);
-      g.gain.exponentialRampToValueAtTime(vol, now + 0.03);
-      g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
-      h.gain.setValueAtTime(0.2, now);
-
-      o1.connect(g);
-      o2.connect(h);
-      h.connect(g);
-      g.connect(ctx.destination);
-
-      o1.start(now);
-      o2.start(now);
-      o1.stop(now + dur + 0.05);
-      o2.stop(now + dur + 0.05);
-    }
-
-    function playChime(freqs = [523.25, 659.25, 783.99, 1046.5]) {
-      ensureAudio();
-      freqs.forEach((f, idx) => setTimeout(() => pluckNote(f, 0.05, 1.8), idx * 80));
-    }
-
-    function paintAudioState(isOn) {
-      const offIcon = document.getElementById('soundOffIcon');
-      const onEl = document.getElementById('soundOnIcon');
-      if (offIcon) offIcon.classList.toggle('hidden', isOn);
-      if (onEl) {
-        onEl.classList.toggle('hidden', !isOn);
-        onEl.classList.toggle('flex', isOn);
-      }
-    }
-
-    function ensureYouTubeAPI() {
-      if (window.YT && window.YT.Player) {
-        initYTPlayer();
-        return;
-      }
-      if (document.getElementById('yt-api-loader')) return;
-      const script = document.createElement('script');
-      script.id = 'yt-api-loader';
-      script.src = 'https://www.youtube.com/iframe_api';
-      document.head.appendChild(script);
-    }
-
-    window.onYouTubeIframeAPIReady = function () {
-      initYTPlayer();
-    };
-
-    function initYTPlayer() {
-      if (ytPlayer || !window.YT || !window.YT.Player) return;
-      ytPlayer = new window.YT.Player('ytPlaylistPlayerHost', {
-        height: '1',
-        width: '1',
-        playerVars: {
-          listType: 'playlist',
-          list: PLAYLIST_ID,
-          autoplay: 0,
-          controls: 0,
-          rel: 0,
-          playsinline: 1
-        },
-        events: {
-          onReady: (ev) => {
-            ytReady = true;
-            try {
-              ev.target.setShuffle(true);
-              const ids = ev.target.getPlaylist();
-              if (Array.isArray(ids) && ids.length > 0) {
-                playlistSize = ids.length;
-              }
-            } catch (e) {}
-
-            if (pendingPlay || playingAudio) {
-              pendingPlay = false;
-              playRandomFromPlaylist();
-            }
-          },
-          onStateChange: (ev) => {
-            const State = window.YT?.PlayerState || {};
-            if (ev.data === State.PLAYING) {
-              clearInterval(melTimer);
-              melTimer = null;
-              playingAudio = true;
-              paintAudioState(true);
-            } else if (ev.data === State.ENDED) {
-              playRandomFromPlaylist();
-            }
-          },
-          onError: () => {
-            if (playingAudio && !melTimer) {
-              runFallbackMelody();
-            }
-          }
-        }
-      });
-    }
-
-    function playRandomFromPlaylist() {
-      if (!ytPlayer || !ytReady) return false;
-      try {
-        ytPlayer.setShuffle(true);
-        const ids = ytPlayer.getPlaylist();
-        const total = Array.isArray(ids) && ids.length > 0 ? ids.length : playlistSize;
-        playlistSize = total;
-
-        let pick = Math.floor(Math.random() * total);
-        if (total > 1 && pick === prevTrackIdx) {
-          pick = (pick + 1) % total;
-        }
-        prevTrackIdx = pick;
-
-        ytPlayer.unMute();
-        ytPlayer.setVolume(80);
-        ytPlayer.playVideoAt(pick);
-        return true;
-      } catch (e) {
-        return false;
-      }
-    }
-
-    function runFallbackMelody() {
-      ensureAudio();
-      clearInterval(melTimer);
-      pluckNote(scaleNotes[stepIdx % scaleNotes.length]);
-      stepIdx++;
-      melTimer = setInterval(() => {
-        if (!playingAudio) return;
-        pluckNote(scaleNotes[stepIdx % scaleNotes.length]);
-        stepIdx++;
-      }, 680);
-    }
-
-    function startAudio(silent = false) {
-      playingAudio = true;
-      paintAudioState(true);
-      ensureYouTubeAPI();
-
-      const launched = playRandomFromPlaylist();
-      if (!launched) {
-        pendingPlay = true;
-        runFallbackMelody();
-      }
-
-      if (!silent) {
-        notifyBanner(`${copyDict[currentLang].toastMusicOn} • ${PLAYLIST_URL}`);
-      }
-    }
-
-    function stopAudio(silent = false) {
-      playingAudio = false;
-      pendingPlay = false;
-      clearInterval(melTimer);
-      melTimer = null;
-      paintAudioState(false);
-
-      if (ytPlayer && ytReady) {
-        try { ytPlayer.pauseVideo(); } catch (e) {}
-      }
-      if (!silent) {
-        notifyBanner(copyDict[currentLang].toastMusicOff);
-      }
-    }
-
-    // ---------------------------------------------------------
-    // 5-STYLE RANDOMIZED PORTAL ENTRANCE & PARALLAX
-    // ---------------------------------------------------------
-    (function initPortalAnd3D() {
-      const openingModes = [
-        { id: 'cube', label: '3D Cube Vortex' },
-        { id: 'envelope', label: 'Royal Envelope Fold' },
-        { id: 'doors', label: 'Twin Palace Doors' },
-        { id: 'prism', label: 'Prism Star Burst' },
-        { id: 'scroll', label: 'Royal Scroll Ascent' }
-      ];
-
-      let activeMode = openingModes[Math.floor(Math.random() * openingModes.length)];
-      const modeBadge = document.getElementById('portalModeBadge');
-      const rigNodes = {
-        cube: document.getElementById('rig-cube'),
-        envelope: document.getElementById('rig-envelope'),
-        doors: document.getElementById('rig-doors'),
-        prism: document.getElementById('rig-prism'),
-        scroll: document.getElementById('rig-scroll')
-      };
-
-      function selectRandomOpeningMode(excludeCurrent = true) {
-        const pool = excludeCurrent && openingModes.length > 1
-          ? openingModes.filter((m) => m.id !== activeMode.id)
-          : openingModes;
-        activeMode = pool[Math.floor(Math.random() * pool.length)];
-
-        Object.entries(rigNodes).forEach(([key, node]) => {
-          if (node) node.classList.toggle('hidden', key !== activeMode.id);
-        });
-        if (modeBadge) {
-          modeBadge.textContent = activeMode.label;
-        }
-      }
-
-      const overlay = document.getElementById('portalOverlay');
-      const cubeNode = document.getElementById('cube3dNode');
-      const rigHost = document.getElementById('portalRigHost');
-      const enterBtn = document.getElementById('enterInvitationBtn');
-      const topHeader = document.getElementById('portalTopHeader');
-      const bottomPrompt = document.getElementById('portalBottomPrompt');
-      const mainApp = document.getElementById('mainEditorialApp');
-
-      let transitioning = false;
-      let anims = [];
-
-      function keepAnim(a) {
-        if (a) anims.push(a);
-        return a;
-      }
-
-      function applyRandomEntryState() {
-        pickRandomPalette(false);
-        selectRandomOpeningMode(false);
-        stepIdx = Math.floor(Math.random() * scaleNotes.length);
-        startAudio(true);
-        if (ytPlayer && ytReady) {
-          playRandomFromPlaylist();
-        }
-      }
-
-      window.addEventListener('DOMContentLoaded', () => {
-        applyRandomEntryState();
-      });
-
-      window.addEventListener('pageshow', (ev) => {
-        if (ev.persisted) {
-          applyRandomEntryState();
-        }
-      });
-
-      function unlockOnce() {
-        if (!playingAudio) {
-          startAudio(true);
-        } else if (ytPlayer && ytReady) {
-          playRandomFromPlaylist();
-        }
-        window.removeEventListener('pointerdown', unlockOnce);
-      }
-      window.addEventListener('pointerdown', unlockOnce, { passive: true });
-
-      function replayInsideTextAnimations() {
-        document.querySelectorAll('.text-animate-in').forEach((el) => {
-          el.style.animation = 'none';
-          void el.offsetWidth;
-          el.style.animation = '';
-        });
-      }
-
-      function triggerPortalEntry(e) {
-        if (e) e.stopPropagation();
-        if (transitioning || !overlay || overlay.classList.contains('portal-hidden')) return;
-        transitioning = true;
-
-        stepIdx = Math.floor(Math.random() * scaleNotes.length);
-        startAudio(true);
-        if (ytPlayer && ytReady) {
-          playRandomFromPlaylist();
-        }
-        playChime([440, 554.37, 659.25, 880]);
-
-        if (rigHost) {
-          const rect = rigHost.getBoundingClientRect();
-          spawnSparkles(rect.left + rect.width / 2, rect.top + rect.height / 2, 38);
-        }
-
-        if (topHeader) {
-          keepAnim(topHeader.animate(
-            [{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(-14px)' }],
-            { duration: 420, easing: 'ease-out', fill: 'forwards' }
-          ));
-        }
-        if (bottomPrompt) {
-          keepAnim(bottomPrompt.animate(
-            [{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(14px)' }],
-            { duration: 420, easing: 'ease-out', fill: 'forwards' }
-          ));
-        }
-
-        if (activeMode.id === 'cube' && cubeNode) {
-          const curTransform = window.getComputedStyle(cubeNode).transform;
-          cubeNode.classList.add('paused-spin');
-          const startRot = curTransform !== 'none' ? curTransform : 'rotateX(-18deg) rotateY(35deg)';
-          keepAnim(cubeNode.animate(
-            [
-              { transform: `${startRot} scale(1)`, opacity: 1 },
-              { transform: `${startRot} rotateY(215deg) scale(1.85)`, opacity: 0 }
-            ],
-            { duration: 920, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
-          ));
-        } else if (activeMode.id === 'envelope') {
-          const flap = document.getElementById('altEnvFlap');
-          const card = document.getElementById('altEnvCard');
-          if (flap) {
-            keepAnim(flap.animate(
-              [{ transform: 'rotateX(0deg)' }, { transform: 'rotateX(175deg)' }],
-              { duration: 520, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
-            ));
-          }
-          if (card) {
-            keepAnim(card.animate(
-              [
-                { transform: 'translateY(0px) scale(1)', opacity: 1 },
-                { transform: 'translateY(-135px) scale(1.25)', opacity: 0 }
-              ],
-              { duration: 760, delay: 220, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
-            ));
-          }
-        } else if (activeMode.id === 'doors') {
-          const dLeft = document.getElementById('altDoorLeft');
-          const dRight = document.getElementById('altDoorRight');
-          if (dLeft) {
-            keepAnim(dLeft.animate(
-              [{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-115deg)' }],
-              { duration: 760, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
-            ));
-          }
-          if (dRight) {
-            keepAnim(dRight.animate(
-              [{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(115deg)' }],
-              { duration: 760, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
-            ));
-          }
-        } else if (activeMode.id === 'prism') {
-          const dia = document.getElementById('altPrismDiamond');
-          if (dia) {
-            keepAnim(dia.animate(
-              [
-                { transform: 'rotate(45deg) scale(1)', opacity: 1 },
-                { transform: 'rotate(225deg) scale(2.4)', opacity: 0 }
-              ],
-              { duration: 820, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
-            ));
-          }
-        } else if (activeMode.id === 'scroll') {
-          const scr = document.getElementById('rig-scroll');
-          if (scr) {
-            keepAnim(scr.animate(
-              [
-                { transform: 'scaleY(1) scaleX(1)', opacity: 1 },
-                { transform: 'scaleY(0.15) scaleX(1.35)', opacity: 0 }
-              ],
-              { duration: 760, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
-            ));
-          }
-        }
-
-        keepAnim(overlay.animate(
-          [{ opacity: 1 }, { opacity: 0 }],
-          { duration: 680, delay: 320, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
-        ));
-
-        setTimeout(() => {
-          if (mainApp) mainApp.classList.remove('portal-locked');
-          replayInsideTextAnimations();
-          overlay.classList.add('portal-hidden');
-          document.body.classList.remove('overflow-hidden');
-          transitioning = false;
-        }, 780);
-      }
-
-      if (rigHost) rigHost.addEventListener('click', triggerPortalEntry);
-      if (enterBtn) enterBtn.addEventListener('click', triggerPortalEntry);
-
-      // 3D Tilt & Parallax
-      const tiltLayer = document.getElementById('bgTiltLayer');
-      if (tiltLayer) {
-        window.addEventListener('mousemove', (e) => {
-          const nx = (e.clientX / window.innerWidth - 0.5) * 2;
-          const ny = (e.clientY / window.innerHeight - 0.5) * 2;
-          tiltLayer.style.transform = `translate3d(${-nx * 14}px, ${-ny * 14}px, 0) rotateX(${ny * 3}deg) rotateY(${-nx * 3}deg)`;
-        }, { passive: true });
-      }
-
-      document.querySelectorAll('[data-tilt-panel]').forEach((panel) => {
-        panel.addEventListener('mousemove', (e) => {
-          const r = panel.getBoundingClientRect();
-          const dx = (e.clientX - r.left) / r.width - 0.5;
-          const dy = (e.clientY - r.top) / r.height - 0.5;
-          panel.style.transform = `perspective(1200px) rotateX(${-dy * 3.5}deg) rotateY(${dx * 3.5}deg)`;
-        });
-        panel.addEventListener('mouseleave', () => {
-          panel.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg)';
-        });
-      });
-
-      const sections = document.querySelectorAll('.reveal-section');
-      if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-shown');
-              io.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        sections.forEach((s) => io.observe(s));
-      } else {
-        sections.forEach((s) => s.classList.add('is-shown'));
-      }
-    })();
-
-    // ---------------------------------------------------------
-    // LIVE COUNTDOWN TO 13 JANUARY 2027 (NO EXTRA ZERO ON DAYS)
-    // ---------------------------------------------------------
-    const targetMs = new Date('2027-01-13T19:00:00+05:30').getTime();
-
-    function refreshTimer() {
-      const rem = Math.max(0, targetMs - Date.now());
-      const d = Math.floor(rem / (1000 * 60 * 60 * 24));
-      const h = Math.floor((rem / (1000 * 60 * 60)) % 24);
-      const m = Math.floor((rem / (1000 * 60)) % 60);
-      const s = Math.floor((rem / 1000) % 60);
-
-      document.getElementById('daysVal').textContent = String(d);
-      document.getElementById('hoursVal').textContent = String(h).padStart(2, '0');
-      document.getElementById('minutesVal').textContent = String(m).padStart(2, '0');
-      document.getElementById('secondsVal').textContent = String(s).padStart(2, '0');
-    }
-
-    refreshTimer();
-    setInterval(refreshTimer, 1000);
-
-    // ---------------------------------------------------------
-    // APPLE / OUTLOOK (.ICS) CALENDAR DOWNLOAD
-    // ---------------------------------------------------------
-    document.getElementById('icsDownloadBtn').addEventListener('click', () => {
-      const ics = [
-        'BEGIN:VCALENDAR',
-        'VERSION:2.0',
-        'PRODID:-//Faizan & Laiba Reception//EN',
-        'BEGIN:VEVENT',
-        'DTSTART:20270113T133000Z',
-        'DTEND:20270113T183000Z',
-        'SUMMARY:Valima Reception - Mohammad Faizan Khan & Laiba Irfan',
-        'DESCRIPTION:Valima Reception of Mohammad Faizan Khan & Laiba Irfan at JK Marriage Hall, Lucknow.',
-        'LOCATION:JK Marriage Hall, Lucknow',
-        'END:VEVENT',
-        'END:VCALENDAR'
-      ].join('\r\n');
-
-      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'Faizan-Laiba-Reception-13Jan2027.ics';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-      notifyBanner(copyDict[currentLang].toastCalendar);
-    });
-
-    // ---------------------------------------------------------
-    // PARTICLE MOTES & CELEBRATORY FLOWER BLAST ANIMATION
-    // ---------------------------------------------------------
-    const cCanvas = document.getElementById('celebrationCanvas');
-    const cCtx = cCanvas ? cCanvas.getContext('2d') : null;
-    let motes = [];
-    let sparkles = [];
-    let flowerBlossoms = [];
-
-    function sizeCanvas() {
-      if (!cCanvas) return;
-      cCanvas.width = window.innerWidth;
-      cCanvas.height = window.innerHeight;
-    }
-
-    function drawStarShape(c, x, y, rOuter, rInner, rot, alpha) {
-      const rgb = getComputedStyle(document.documentElement).getPropertyValue('--sparkle-rgb').trim() || '250, 215, 181';
-      c.save();
-      c.translate(x, y);
-      c.rotate(rot);
-      c.beginPath();
-      for (let i = 0; i < 8; i++) {
-        const rad = i % 2 === 0 ? rOuter : rInner;
-        const ang = (i * Math.PI) / 4;
-        const px = Math.cos(ang) * rad;
-        const py = Math.sin(ang) * rad;
-        i === 0 ? c.moveTo(px, py) : c.lineTo(px, py);
-      }
-      c.closePath();
-      c.fillStyle = `rgba(${rgb}, ${alpha})`;
-      c.fill();
-      c.restore();
-    }
-
-    function drawFlowerBlossom(c, fl) {
-      c.save();
-      c.translate(fl.x, fl.y);
-      c.rotate(fl.rot);
-      c.globalAlpha = Math.max(0, fl.alpha);
-
-      const petals = 5;
-      for (let i = 0; i < petals; i++) {
-        c.save();
-        c.rotate((Math.PI * 2 * i) / petals);
-        c.beginPath();
-        c.ellipse(0, -fl.size * 0.58, fl.size * 0.34, fl.size * 0.62, 0, 0, Math.PI * 2);
-        c.fillStyle = fl.petalColor;
-        c.fill();
-        c.restore();
-      }
-
-      c.beginPath();
-      c.arc(0, 0, fl.size * 0.24, 0, Math.PI * 2);
-      c.fillStyle = '#F6C445';
-      c.fill();
-      c.restore();
-    }
-
-    function spawnSparkles(x, y, total = 30) {
-      for (let i = 0; i < total; i++) {
-        const ang = (Math.PI * 2 * i) / total + (Math.random() - 0.5) * 0.35;
-        const spd = 2 + Math.random() * 5;
-        sparkles.push({
-          x, y,
-          vx: Math.cos(ang) * spd,
-          vy: Math.sin(ang) * spd - 0.8,
-          size: 3.5 + Math.random() * 4,
-          rot: Math.random() * Math.PI,
-          vRot: (Math.random() - 0.5) * 0.14,
-          alpha: 1,
-          decay: 0.016 + Math.random() * 0.012
-        });
-      }
-    }
-
-    function spawnFlowerBlast(x, y, total = 38) {
-      const flowerPalette = ['#F7B2C4', '#FCE4EC', '#F9C784', '#E88DA8', '#FFF3B0'];
-      for (let i = 0; i < total; i++) {
-        const ang = (Math.PI * 2 * i) / total + (Math.random() - 0.5) * 0.45;
-        const spd = 2.6 + Math.random() * 6.8;
-        flowerBlossoms.push({
-          x,
-          y,
-          vx: Math.cos(ang) * spd,
-          vy: Math.sin(ang) * spd - 2.2,
-          size: 7 + Math.random() * 7.5,
-          rot: Math.random() * Math.PI * 2,
-          vRot: (Math.random() - 0.5) * 0.16,
-          petalColor: flowerPalette[i % flowerPalette.length],
-          alpha: 1,
-          decay: 0.011 + Math.random() * 0.008
-        });
-      }
-    }
-
-    function runParticles() {
-      if (!cCanvas || !cCtx) return;
-      sizeCanvas();
-      window.addEventListener('resize', sizeCanvas);
-
-      const n = Math.min(44, Math.floor(window.innerWidth / 24));
-      motes = Array.from({ length: n }, () => ({
-        x: Math.random() * cCanvas.width,
-        y: Math.random() * cCanvas.height,
-        r: 1.2 + Math.random() * 2.4,
-        vy: -0.2 - Math.random() * 0.3,
-        vx: (Math.random() - 0.5) * 0.25,
-        alpha: 0.25 + Math.random() * 0.5,
-        star: Math.random() > 0.65,
-        rot: Math.random() * Math.PI,
-        vRot: (Math.random() - 0.5) * 0.02
-      }));
-
-      function frame() {
-        cCtx.clearRect(0, 0, cCanvas.width, cCanvas.height);
-        const rgb = getComputedStyle(document.documentElement).getPropertyValue('--sparkle-rgb').trim() || '250, 215, 181';
-
-        for (const m of motes) {
-          m.x += m.vx;
-          m.y += m.vy;
-          m.rot += m.vRot;
-          if (m.y < -12) { m.y = cCanvas.height + 12; m.x = Math.random() * cCanvas.width; }
-          if (m.x < -12) m.x = cCanvas.width + 12;
-          if (m.x > cCanvas.width + 12) m.x = -12;
-
-          if (m.star) {
-            drawStarShape(cCtx, m.x, m.y, m.r * 2.2, m.r * 0.75, m.rot, m.alpha);
-          } else {
-            cCtx.beginPath();
-            cCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
-            cCtx.fillStyle = `rgba(${rgb}, ${m.alpha})`;
-            cCtx.fill();
-          }
-        }
-
-        for (let i = sparkles.length - 1; i >= 0; i--) {
-          const sp = sparkles[i];
-          sp.x += sp.vx;
-          sp.y += sp.vy;
-          sp.vy += 0.06;
-          sp.vx *= 0.98;
-          sp.rot += sp.vRot;
-          sp.alpha -= sp.decay;
-          if (sp.alpha <= 0) sparkles.splice(i, 1);
-          else drawStarShape(cCtx, sp.x, sp.y, sp.size, sp.size * 0.35, sp.rot, sp.alpha);
-        }
-
-        for (let i = flowerBlossoms.length - 1; i >= 0; i--) {
-          const fl = flowerBlossoms[i];
-          fl.x += fl.vx;
-          fl.y += fl.vy;
-          fl.vy += 0.085;
-          fl.vx *= 0.975;
-          fl.rot += fl.vRot;
-          fl.alpha -= fl.decay;
-          if (fl.alpha <= 0) flowerBlossoms.splice(i, 1);
-          else drawFlowerBlossom(cCtx, fl);
-        }
-
-        requestAnimationFrame(frame);
-      }
-
-      frame();
-    }
-
-    runParticles();
-
-    // ---------------------------------------------------------
-    // DU'A COLLECTION WITH FLOWER BLAST ANIMATION
+    // FLOWER-BLAST DU'A GENERATOR & PARTICLE CANVAS
     // ---------------------------------------------------------
     const duaList = [
       {
-        ar: "بَارَكَ ٱللَّٰهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+        arabic: "بَارَكَ ٱللَّٰهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
         en: "“May Allah bless you, shower His blessings upon you, and unite you both in goodness.”",
         hi: "“अल्लाह तुम्हें बरकत दे, तुम दोनों पर अपनी रहमतें नाज़िल फ़रमाए और तुम्हें हर भलाई में एक साथ जोड़े रखे।”",
         ur: "”اللہ تمہیں برکت دے، تم دونوں پر اپنی برکتیں نازل فرمائے اور تمہیں ہر بھلائی میں جمع رکھے۔“"
       },
       {
-        ar: "اللَّهُمَّ اجْعَلْ بَيْنَهُمَا مَوَدَّةً وَرَحْمَةً وَسَكِينَةً",
+        arabic: "اللَّهُمَّ اجْعَلْ بَيْنَهُمَا مَوَدَّةً وَرَحْمَةً وَسَكِينَةً",
         en: "“O Allah, place enduring affection, mercy, and serene tranquility between Faizan and Laiba.”",
         hi: "“ऐ अल्लाह, फ़ैज़ान और लाइबा के दरमियान अटूट मोहब्बत, रहमत और दिली सुकून अता फ़रमा।”",
         ur: "”اے اللہ! فیضان اور لائبہ کے درمیان دائمی محبت، رحمت اور قلبی سکون پیدا فرما۔“"
       },
       {
-        ar: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ",
+        arabic: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ",
         en: "“Our Lord, grant them in each other and their righteous offspring the comfort and joy of their eyes.”",
         hi: "“ऐ हमारे रब, इन्हें एक-दूसरे और नेक औलाद से आँखों की ठंडक और ख़ुशी अता फ़रमा।”",
         ur: "”اے ہمارے رب! ہمیں ہمارے جیون ساتھیوں اور نیک اولاد سے آنکھوں کی ٹھنڈک عطا فرما۔“"
       },
       {
-        ar: "اللَّهُمَّ بَارِكْ لَهُمَا فِي بَيْتِهِمَا وَارْزُقْهُمَا السَّعَادَةَ الدَّائِمَةَ",
+        arabic: "اللَّهُمَّ بَارِكْ لَهُمَا فِي بَيْتِهِمَا وَارْزُقْهُمَا السَّعَادَةَ الدَّائِمَةَ",
         en: "“O Allah, fill their home with barakah, light, gratitude, and everlasting happiness.”",
         hi: "“ऐ अल्लाह, इनके घर को बरकत, नूर, शुक्रगुज़ारी और हमेशा रहने वाली ख़ुशियों से भर दे।”",
         ur: "”اے اللہ! ان کے گھر کو برکت، نور، شکر گزاری اور دائمی سعادتوں سے معمور فرما۔“"
       }
     ];
 
-    let duaIndex = 0;
-    let duaTotalSent = 1;
-    let duaTouched = false;
+    const celCanvas = document.getElementById('celebrationCanvas');
+    const celCtx = celCanvas ? celCanvas.getContext('2d') : null;
+    let ambientStars = [];
+    let flowerParticles = [];
 
-    const duaBtn = document.getElementById('duaBlastBtn');
-    const duaTurnCard = document.getElementById('duaTurnCard');
-    const duaTextGroup = document.getElementById('duaTextGroup');
-    const duaArEl = document.getElementById('activeDuaArabic');
-    const duaTrEl = document.getElementById('activeDuaTranslation');
-    const duaCounterEl = document.getElementById('duaCounterText');
-
-    function paintDua(idx, lang) {
-      const item = duaList[idx];
-      duaArEl.textContent = item.ar;
-      duaTrEl.textContent = item[lang] || item.en;
+    function resizeCelCanvas() {
+      if (!celCanvas) return;
+      celCanvas.width = window.innerWidth;
+      celCanvas.height = window.innerHeight;
     }
 
-    duaBtn.addEventListener('click', () => {
-      let next = duaIndex;
-      while (next === duaIndex && duaList.length > 1) {
-        next = Math.floor(Math.random() * duaList.length);
+    function drawFlowerBlossom(c, x, y, size, rot, color, alpha) {
+      c.save();
+      c.translate(x, y);
+      c.rotate(rot);
+      c.globalAlpha = Math.max(0, alpha);
+      c.fillStyle = color;
+      for (let i = 0; i < 5; i++) {
+        c.rotate((Math.PI * 2) / 5);
+        c.beginPath();
+        c.ellipse(0, -size * 0.55, size * 0.34, size * 0.58, 0, 0, Math.PI * 2);
+        c.fill();
       }
-      duaIndex = next;
-      duaTotalSent++;
-      duaTouched = true;
+      c.beginPath();
+      c.arc(0, 0, size * 0.24, 0, Math.PI * 2);
+      c.fillStyle = '#FFF3C4';
+      c.fill();
+      c.restore();
+    }
 
-      playChime([523.25, 659.25, 783.99, 1046.5]);
-      const r = duaBtn.getBoundingClientRect();
-      spawnFlowerBlast(r.left + r.width / 2, r.top + r.height / 2, 42);
-      spawnSparkles(r.left + r.width / 2, r.top + r.height / 2, 22);
+    function burstFlowersAndSparkles(cx, cy, count = 34) {
+      const petalColors = ['#FAD7B5', '#F7A8B8', '#FFE4A3', '#F59E9E', '#FFF8E7'];
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.45;
+        const speed = 2.2 + Math.random() * 5.8;
+        flowerParticles.push({
+          x: cx,
+          y: cy,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 1.6,
+          size: 6 + Math.random() * 6,
+          rot: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.14,
+          color: petalColors[i % petalColors.length],
+          alpha: 1,
+          decay: 0.011 + Math.random() * 0.008
+        });
+      }
+    }
 
-      duaTurnCard.classList.remove('dua-flower-bloom');
-      void duaTurnCard.offsetWidth;
-      duaTurnCard.classList.add('dua-flower-bloom');
+    (function initCelebrationLoop() {
+      if (!celCanvas || !celCtx) return;
+      resizeCelCanvas();
+      window.addEventListener('resize', resizeCelCanvas);
 
-      paintDua(duaIndex, currentLang);
-      duaTextGroup.classList.remove('dua-text-pop');
-      void duaTextGroup.offsetWidth;
-      duaTextGroup.classList.add('dua-text-pop');
+      const moteCount = Math.min(44, Math.floor(window.innerWidth / 24));
+      ambientStars = Array.from({ length: moteCount }, () => ({
+        x: Math.random() * celCanvas.width,
+        y: Math.random() * celCanvas.height,
+        r: 1.2 + Math.random() * 2.2,
+        vy: -0.18 - Math.random() * 0.3,
+        vx: (Math.random() - 0.5) * 0.22,
+        alpha: 0.22 + Math.random() * 0.45
+      }));
 
-      duaCounterEl.textContent = copyDict[currentLang].duaCounter(duaTotalSent);
-    });
+      function frame() {
+        celCtx.clearRect(0, 0, celCanvas.width, celCanvas.height);
+        const rgb = getComputedStyle(document.documentElement).getPropertyValue('--sparkle-rgb').trim() || '250, 215, 181';
+
+        for (let m of ambientStars) {
+          m.x += m.vx;
+          m.y += m.vy;
+          if (m.y < -10) { m.y = celCanvas.height + 10; m.x = Math.random() * celCanvas.width; }
+          if (m.x < -10) m.x = celCanvas.width + 10;
+          if (m.x > celCanvas.width + 10) m.x = -10;
+          celCtx.beginPath();
+          celCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+          celCtx.fillStyle = `rgba(${rgb}, ${m.alpha})`;
+          celCtx.fill();
+        }
+
+        for (let i = flowerParticles.length - 1; i >= 0; i--) {
+          const f = flowerParticles[i];
+          f.x += f.vx;
+          f.y += f.vy;
+          f.vy += 0.075;
+          f.vx *= 0.985;
+          f.rot += f.vRot;
+          f.alpha -= f.decay;
+          if (f.alpha <= 0) {
+            flowerParticles.splice(i, 1);
+          } else {
+            drawFlowerBlossom(celCtx, f.x, f.y, f.size, f.rot, f.color, f.alpha);
+          }
+        }
+
+        requestAnimationFrame(frame);
+      }
+
+      frame();
+    })();
+
+    let duaIdx = 0;
+    let duaBlessedCount = 1;
+    let duaWasClicked = false;
+
+    const duaBlastBtn = document.getElementById('duaBlastBtn');
+    const duaTurnCard = document.getElementById('duaTurnCard');
+    const duaTextGroup = document.getElementById('duaTextGroup');
+    const activeDuaArabic = document.getElementById('activeDuaArabic');
+    const activeDuaTranslation = document.getElementById('activeDuaTranslation');
+    const duaCounterText = document.getElementById('duaCounterText');
+
+    function renderDua(idx, lang) {
+      const item = duaList[idx];
+      if (!item) return;
+      if (activeDuaArabic) activeDuaArabic.textContent = item.arabic;
+      if (activeDuaTranslation) activeDuaTranslation.textContent = item[lang] || item.en;
+    }
+
+    if (duaBlastBtn) {
+      duaBlastBtn.addEventListener('click', () => {
+        let next = duaIdx;
+        while (next === duaIdx && duaList.length > 1) {
+          next = Math.floor(Math.random() * duaList.length);
+        }
+        duaIdx = next;
+        duaBlessedCount++;
+        duaWasClicked = true;
+
+        playChime([523.25, 659.25, 783.99, 1046.5]);
+        const r = duaBlastBtn.getBoundingClientRect();
+        burstFlowersAndSparkles(r.left + r.width / 2, r.top + r.height / 2, 38);
+
+        if (duaTurnCard) {
+          duaTurnCard.classList.remove('dua-flower-bloom');
+          void duaTurnCard.offsetWidth;
+          duaTurnCard.classList.add('dua-flower-bloom');
+        }
+
+        renderDua(duaIdx, currentLang);
+
+        if (duaTextGroup) {
+          duaTextGroup.classList.remove('dua-text-pop');
+          void duaTextGroup.offsetWidth;
+          duaTextGroup.classList.add('dua-text-pop');
+        }
+
+        if (duaCounterText) {
+          duaCounterText.textContent = copyDict[currentLang].duaHintCount(duaBlessedCount);
+        }
+      });
+    }
 
     // ---------------------------------------------------------
-    // 3-LANGUAGE SWITCHER (EN / HI / UR)
+    // LIVE COUNTDOWN TO 13 JANUARY 2027 & .ICS DOWNLOAD
+    // ---------------------------------------------------------
+    const eventTimestamp = new Date('2027-01-13T19:00:00+05:30').getTime();
+
+    function updateCountdown() {
+      const diff = Math.max(0, eventTimestamp - Date.now());
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+
+      const dEl = document.getElementById('daysVal');
+      const hEl = document.getElementById('hoursVal');
+      const mEl = document.getElementById('minutesVal');
+      const sEl = document.getElementById('secondsVal');
+
+      if (dEl) dEl.textContent = String(d);
+      if (hEl) hEl.textContent = String(h).padStart(2, '0');
+      if (mEl) mEl.textContent = String(m).padStart(2, '0');
+      if (sEl) sEl.textContent = String(s).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    const icsBtn = document.getElementById('icsDownloadBtn');
+    if (icsBtn) {
+      icsBtn.addEventListener('click', () => {
+        const ics = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Faizan & Laiba Reception//EN',
+          'BEGIN:VEVENT',
+          'DTSTART:20270113T133000Z',
+          'DTEND:20270113T183000Z',
+          'SUMMARY:Valima Reception - Mohammad Faizan Khan & Laiba Irfan',
+          'DESCRIPTION:Valima Reception of Mohammad Faizan Khan & Laiba Irfan at JK Marriage Hall, Lucknow.',
+          'LOCATION:JK Marriage Hall, Lucknow',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Faizan-Laiba-Reception-13Jan2027.ics';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+    }
+
+    // ---------------------------------------------------------
+    // LANGUAGE SWITCHER (ENGLISH / HINDI / URDU)
     // ---------------------------------------------------------
     function changeLanguage(lang) {
       if (!copyDict[lang]) return;
@@ -2118,14 +1722,18 @@
       });
 
       document.querySelectorAll('[data-i18n]').forEach((el) => {
-        const k = el.getAttribute('data-i18n');
-        if (dict[k] && typeof dict[k] === 'string') {
-          el.textContent = dict[k];
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] && typeof dict[key] === 'string') {
+          el.textContent = dict[key];
         }
       });
 
-      paintDua(duaIndex, lang);
-      duaCounterEl.textContent = duaTouched ? dict.duaCounter(duaTotalSent) : dict.duaInitial;
+      renderDua(duaIdx, lang);
+      if (duaCounterText) {
+        duaCounterText.textContent = duaWasClicked
+          ? dict.duaHintCount(duaBlessedCount)
+          : dict.duaHintInitial;
+      }
     }
 
     changeLanguage('en');
